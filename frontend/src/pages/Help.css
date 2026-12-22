@@ -1,0 +1,130 @@
+
+.help-page {
+  padding: 25px;
+  background: #f8f7fb;
+  min-height: 100%;
+  color: #302b3b;
+}
+
+.help-page h1 {
+  font-size: 25px;
+  margin: 0 0 6px;
+}
+
+.help-subtitle {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.help-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 22px;
+  max-width: 800px;
+  margin-bottom: 18px;
+}
+
+.help-card h2 {
+  font-size: 17px;
+  margin: 0 0 18px;
+}
+
+.help-search,
+.help-card form input,
+.help-card form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px;
+  border: 1px solid #e5e1eb;
+  border-radius: 7px;
+  outline: none;
+  font: inherit;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.help-search:focus,
+.help-card form input:focus,
+.help-card form textarea:focus {
+  border-color: #8061bc;
+}
+
+.faq-item {
+  border-top: 1px solid #eee;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 16px 0;
+  background: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  font-size: 14px;
+  color: #302b3b;
+  cursor: pointer;
+}
+
+.faq-question span {
+  color: #8061bc;
+  font-size: 20px;
+}
+
+.help-answer {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 15px;
+}
+
+.help-description {
+  font-size: 13px;
+  color: #888;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+.help-card form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.help-card form textarea {
+  resize: vertical;
+}
+
+.help-submit {
+  background: #8061bc;
+  color: white;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.help-submit:hover {
+  background: #6c4da8;
+}
+
+.help-message {
+  font-size: 13px;
+  color: #287b43;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+  .help-page {
+    padding: 15px;
+  }
+
+  .help-card {
+    padding: 17px;
+  }
+}

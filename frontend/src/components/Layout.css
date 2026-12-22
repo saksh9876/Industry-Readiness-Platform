@@ -1,0 +1,46 @@
+/* =========================================
+   LAYOUT ALIGNMENT FIX
+========================================= */
+
+.app-layout {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.training-ground-layout {
+  width: 100%;
+  flex: 1;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: stretch;
+  margin: 0;
+  padding: 0;
+  gap: 0;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  min-height: calc(100vh - 80px);
+  margin: 0;
+  padding: 0;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+  .training-ground-layout {
+    min-height: calc(100vh - 114px);
+  }
+
+  .main-content {
+    min-height: calc(100vh - 114px);
+  }
+}

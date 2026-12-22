@@ -1,0 +1,409 @@
+
+/* ==========================================================
+   7CODEARENA – TRAINING GROUND
+   Premium Lavender | White | Soft Cyan Theme
+========================================================== */
+
+.training-home {
+  --primary: #8054d8;
+  --primary-dark: #633bb5;
+  --primary-light: #f0eaff;
+  --lavender: #f7f3ff;
+  --cyan: #e8f8fb;
+  --text: #302344;
+  --muted: #756d83;
+  --border: #e9e2f3;
+  --white: #ffffff;
+
+  width: 100%;
+  max-width: 1500px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 30px;
+  color: var(--text);
+  background: linear-gradient(135deg, #fcfaff 0%, #f8faff 55%, #f1fbfc 100%);
+  box-sizing: border-box;
+}
+
+/* ================= HEADER ================= */
+
+.training-heading {
+  margin-bottom: 28px;
+}
+
+.training-label,
+.track-label {
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.training-heading h1 {
+  color: var(--text);
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.training-heading p,
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ================= MERN TRACK BANNER ================= */
+
+.learning-track {
+  min-height: 260px;
+  padding: 32px 38px;
+  border: 1px solid #e5d8fa;
+  border-radius: 24px;
+
+  background:
+    radial-gradient(
+      circle at 85% 35%,
+      #d9c7ff 0,
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 15% 100%,
+      #d9f5f8 0,
+      transparent 32%
+    ),
+    linear-gradient(
+      115deg,
+      #eee5ff 0%,
+      #faf8ff 55%,
+      #eaf8fb 100%
+    );
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(104, 69, 170, 0.07);
+}
+
+.track-content {
+  position: relative;
+  z-index: 2;
+}
+
+.track-content h2 {
+  color: #39245e;
+  font-size: 26px;
+  font-weight: 800;
+  margin: 13px 0 8px;
+}
+
+.track-content p {
+  color: #6f6680;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.track-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 20px 0;
+  font-size: 13px;
+  color: #55476c;
+  font-weight: 600;
+}
+
+/* ================= PRIMARY BUTTON ================= */
+
+.primary-button {
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #8960df, #7046c4);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(112, 70, 196, 0.2);
+  transition: all 0.25s ease;
+}
+
+.primary-button:hover {
+  background: linear-gradient(135deg, #7046c4, #5934a5);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(112, 70, 196, 0.25);
+}
+
+/* ================= MERN VISUAL ================= */
+
+.track-visual {
+  position: relative;
+  width: 190px;
+  height: 190px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.mern-symbol {
+  width: 105px;
+  height: 105px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 35px rgba(115, 80, 181, 0.18);
+  display: grid;
+  place-items: center;
+  font-size: 55px;
+  animation: mernFloat 3s ease-in-out infinite;
+  z-index: 2;
+}
+
+.orbit {
+  position: absolute;
+  border: 1px dashed #a98bdd;
+  border-radius: 50%;
+  animation: orbitRotate 12s linear infinite;
+}
+
+.orbit-one {
+  width: 155px;
+  height: 155px;
+}
+
+.orbit-two {
+  width: 185px;
+  height: 185px;
+  border-color: #8bcbd5;
+  animation-direction: reverse;
+}
+
+@keyframes mernFloat {
+  50% {
+    transform: translateY(-10px) rotate(5deg);
+  }
+}
+
+@keyframes orbitRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ================= SECTION ================= */
+
+.training-section {
+  margin-top: 42px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  color: var(--text);
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+/* ================= TEXT BUTTON ================= */
+
+.text-button {
+  background: transparent;
+  border: 0;
+  color: var(--primary);
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.text-button:hover {
+  color: var(--primary-dark);
+}
+
+/* ================= SKILL BRANCH CARDS ================= */
+
+.branch-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.branch-card,
+.journey-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 5px 18px rgba(72, 48, 112, 0.035);
+  transition: all 0.25s ease;
+}
+
+.branch-card:hover,
+.journey-card:hover {
+  transform: translateY(-5px);
+  border-color: #c8b1f0;
+  box-shadow: 0 14px 32px rgba(115, 82, 165, 0.11);
+}
+
+.branch-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: #f1eaff;
+  color: var(--primary);
+  font-size: 24px;
+}
+
+.branch-number {
+  display: block;
+  margin-top: 17px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #958ba5;
+  font-weight: 800;
+}
+
+.branch-card h3,
+.journey-card h3 {
+  color: var(--text);
+  margin: 9px 0;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.branch-card p,
+.journey-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ================= BRANCH FOOTER ================= */
+
+.branch-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #716681;
+}
+
+.branch-footer button,
+.journey-card button {
+  background: #f0eaff;
+  color: var(--primary-dark);
+  border: 1px solid #e7dcfa;
+  border-radius: 9px;
+  padding: 9px 13px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.branch-footer button:hover,
+.journey-card button:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+/* ================= LEARNING JOURNEY ================= */
+
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.journey-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.journey-card > span {
+  font-size: 30px;
+}
+
+.journey-card button {
+  margin-top: 15px;
+}
+
+/* ================= FOOTER BANNER ================= */
+
+.training-footer {
+  margin-top: 40px;
+  padding: 32px 22px;
+  text-align: center;
+  border: 1px solid #e7def7;
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 90% 20%, #d9f3f7 0, transparent 30%),
+    linear-gradient(110deg, #eee7ff, #f8f5ff);
+}
+
+.training-footer h2 {
+  font-size: 21px;
+  font-weight: 800;
+  color: #6744ad;
+}
+
+.training-footer p {
+  font-size: 13px;
+  color: #756b84;
+  margin-top: 9px;
+  line-height: 1.7;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1050px) {
+  .branch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .journey-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .training-home {
+    padding: 16px;
+  }
+
+  .learning-track {
+    padding: 24px;
+  }
+
+  .track-content h2 {
+    font-size: 22px;
+  }
+
+  .track-visual {
+    display: none;
+  }
+
+  .branch-grid,
+  .journey-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .training-footer {
+    padding: 25px 16px;
+  }
+}

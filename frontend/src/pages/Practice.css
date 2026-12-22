@@ -1,0 +1,2294 @@
+
+/* ========================================
+   PRACTICE & DEVELOPMENT - WHITE THEME
+======================================== */
+
+.pd-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 28px;
+  background: #ffffff;
+  color: #29243a;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.pd-page * {
+  box-sizing: border-box;
+}
+
+/* Page Heading */
+
+.pd-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 26px 30px;
+  background: #ffffff;
+  border: 1px solid #eeeaf3;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.pd-eyebrow {
+  display: inline-block;
+  color: #8061bc;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.pd-heading h1 {
+  font-size: 27px;
+  margin: 0 0 8px;
+  color: #29243a;
+  font-weight: 700;
+}
+
+.pd-heading p {
+  margin: 0;
+  font-size: 13px;
+  color: #858092;
+}
+
+.pd-heading-icon {
+  font-size: 43px;
+}
+
+/* Statistics */
+
+.pd-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.pd-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 23px 20px;
+  background: #ffffff;
+  border: 1px solid #eeeaf3;
+  border-radius: 14px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pd-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(50, 35, 80, 0.07);
+}
+
+.pd-stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+.pd-stat-icon.purple {
+  background: #f2edfb;
+  color: #8061bc;
+}
+
+.pd-stat-icon.green {
+  background: #eaf7ef;
+  color: #29945a;
+}
+
+.pd-stat-icon.orange {
+  background: #fff3e7;
+  color: #d88836;
+}
+
+.pd-stat-icon.blue {
+  background: #edf4fc;
+  color: #397bb9;
+}
+
+.pd-stat-card span {
+  display: block;
+  font-size: 12px;
+  color: #777184;
+}
+
+.pd-stat-card h2 {
+  margin: 5px 0;
+  font-size: 25px;
+  color: #29243a;
+}
+
+.pd-stat-card small {
+  color: #9993a3;
+  font-size: 11px;
+}
+
+/* Performance */
+
+.pd-performance {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 28px;
+  background: #ffffff;
+  border: 1px solid #eeeaf3;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.pd-performance h2 {
+  font-size: 21px;
+  margin: 0 0 8px;
+  color: #29243a;
+}
+
+.pd-performance p {
+  margin: 0;
+  color: #858092;
+  font-size: 13px;
+}
+
+.pd-performance-progress {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #777184;
+  font-size: 12px;
+}
+
+.pd-performance-circle {
+  width: 65px;
+  height: 65px;
+  border: 5px solid #eee8f8;
+  border-top-color: #8061bc;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pd-performance-circle strong {
+  color: #29243a;
+  font-size: 15px;
+}
+
+/* Navigation Tabs */
+
+.pd-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 5px 0 17px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid #eeeaf3;
+}
+
+.pd-tabs button {
+  padding: 11px 17px;
+  border: 1px solid #eeeaf3;
+  background: #ffffff;
+  border-radius: 9px;
+  color: #696375;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.pd-tabs button:hover {
+  background: #f8f6fc;
+  color: #8061bc;
+  border-color: #dcd1ef;
+}
+
+.pd-tabs button.active {
+  background: #f4f0fb;
+  color: #7655b2;
+  border-color: #dcd1ef;
+}
+
+/* Main Panels */
+
+.pd-panel {
+  padding: 24px;
+  margin-bottom: 22px;
+  background: #ffffff;
+  border: 1px solid #eeeaf3;
+  border-radius: 15px;
+}
+
+.pd-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.pd-section-heading h2 {
+  margin: 0 0 7px;
+  font-size: 19px;
+  color: #29243a;
+}
+
+.pd-section-heading p {
+  margin: 0;
+  font-size: 12px;
+  color: #898395;
+}
+
+.pd-count {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #f5f2fa;
+  color: #7655b2;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Filters */
+
+.pd-filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.pd-filters input,
+.pd-filters select,
+.pd-modal input,
+.pd-modal select,
+.pd-modal textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e8e4ef;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #393346;
+  outline: none;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.pd-filters input:focus,
+.pd-filters select:focus,
+.pd-modal input:focus,
+.pd-modal select:focus,
+.pd-modal textarea:focus {
+  border-color: #a48acb;
+  box-shadow: 0 0 0 3px rgba(128, 97, 188, 0.08);
+}
+
+/* Assignment Cards */
+
+.pd-assignment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pd-assignment-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 19px;
+  border: 1px solid #eeeaf3;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: 0.25s ease;
+}
+
+.pd-assignment-card:hover {
+  border-color: #d8cbea;
+  box-shadow: 0 5px 18px rgba(50, 35, 80, 0.05);
+  transform: translateY(-2px);
+}
+
+.pd-assignment-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  min-width: 0;
+}
+
+.pd-assignment-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f1fb;
+  border-radius: 11px;
+  font-size: 20px;
+}
+
+.pd-assignment-info {
+  min-width: 0;
+}
+
+.pd-assignment-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pd-assignment-title-row h3 {
+  margin: 0;
+  font-size: 14px;
+  color: #302a3d;
+}
+
+.pd-assignment-info > p {
+  margin: 9px 0;
+  color: #858092;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.pd-assignment-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  color: #777184;
+  font-size: 11px;
+}
+
+.pd-assignment-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.pd-assignment-skills span {
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #f6f4f9;
+  color: #756d83;
+  font-size: 10px;
+}
+
+.pd-deadline {
+  display: block;
+  margin-top: 10px;
+  color: #8a8495;
+  font-size: 11px;
+}
+
+/* Status */
+
+.pd-status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.pd-status.pending {
+  background: #fff4e7;
+  color: #c47b27;
+}
+
+.pd-status.in-progress {
+  background: #edf4ff;
+  color: #3977b8;
+}
+
+.pd-status.submitted {
+  background: #f1edfb;
+  color: #8061bc;
+}
+
+.pd-status.reviewed {
+  background: #eaf7ef;
+  color: #298553;
+}
+
+/* Buttons */
+
+.pd-assignment-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+.pd-view-btn,
+.pd-submit-btn,
+.pd-feature-card button,
+.pd-project-card button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.pd-view-btn {
+  background: #ffffff;
+  color: #6f5a91;
+  border: 1px solid #ded5eb;
+}
+
+.pd-view-btn:hover {
+  background: #f8f5fc;
+}
+
+.pd-submit-btn,
+.pd-feature-card button,
+.pd-project-card button {
+  background: #8061bc;
+  color: #ffffff;
+  border: 1px solid #8061bc;
+}
+
+.pd-submit-btn:hover,
+.pd-feature-card button:hover,
+.pd-project-card button:hover {
+  background: #6e50a9;
+  transform: translateY(-2px);
+}
+
+.pd-waiting,
+.pd-reviewed {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.pd-waiting {
+  color: #3977b8;
+}
+
+.pd-reviewed {
+  color: #29945a;
+}
+
+/* Empty State */
+
+.pd-empty {
+  text-align: center;
+  padding: 40px 15px;
+  color: #858092;
+}
+
+.pd-empty span {
+  font-size: 30px;
+}
+
+.pd-empty h3 {
+  color: #302a3d;
+  font-size: 16px;
+}
+
+/* Challenge Cards */
+
+.pd-feature-grid,
+.pd-project-grid,
+.pd-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.pd-feature-card,
+.pd-project-card,
+.pd-portfolio-card {
+  position: relative;
+  padding: 21px;
+  background: #ffffff;
+  border: 1px solid #eeeaf3;
+  border-radius: 13px;
+  transition: 0.25s ease;
+}
+
+.pd-feature-card:hover,
+.pd-project-card:hover,
+.pd-portfolio-card:hover {
+  transform: translateY(-4px);
+  border-color: #d9cceb;
+  box-shadow: 0 7px 20px rgba(50, 35, 80, 0.06);
+}
+
+.pd-feature-icon,
+.pd-project-icon {
+  display: block;
+  font-size: 29px;
+  margin-bottom: 15px;
+}
+
+.pd-feature-tag {
+  display: inline-block;
+  padding: 5px 9px;
+  background: #f4f0fb;
+  color: #8061bc;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.pd-feature-card h3,
+.pd-project-card h3,
+.pd-portfolio-card h3 {
+  color: #302a3d;
+  font-size: 15px;
+  margin: 13px 0 8px;
+}
+
+.pd-feature-card p,
+.pd-project-card p,
+.pd-portfolio-card p {
+  color: #858092;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.pd-feature-meta,
+.pd-project-skills {
+  color: #777184;
+  font-size: 11px;
+  margin: 14px 0;
+}
+
+.pd-feature-card button,
+.pd-project-card button {
+  margin-top: 8px;
+}
+
+/* Portfolio */
+
+.pd-portfolio-card > span {
+  font-size: 25px;
+}
+
+.pd-portfolio-card strong {
+  display: block;
+  color: #8061bc;
+  font-size: 18px;
+  margin: 12px 0;
+}
+
+.pd-portfolio-card small {
+  display: block;
+  color: #858092;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Upcoming Deadlines */
+
+.pd-deadline-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.pd-deadline-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f0edf4;
+}
+
+.pd-deadline-item:last-child {
+  border-bottom: none;
+}
+
+.pd-deadline-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pd-deadline-item strong {
+  color: #393346;
+  font-size: 12px;
+}
+
+.pd-deadline-item div span {
+  color: #898395;
+  font-size: 11px;
+}
+
+.pd-deadline-status {
+  color: #8061bc;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Modals */
+
+.pd-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(35, 29, 46, 0.35);
+  backdrop-filter: blur(4px);
+}
+
+.pd-modal {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 15px 50px rgba(35, 29, 46, 0.15);
+}
+
+.pd-modal h2 {
+  color: #302a3d;
+  font-size: 21px;
+  margin: 5px 0 10px;
+}
+
+.pd-modal > p {
+  color: #858092;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.pd-close {
+  position: absolute;
+  right: 17px;
+  top: 13px;
+  border: none;
+  background: transparent;
+  color: #777184;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.pd-modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.pd-modal-meta span {
+  padding: 7px 10px;
+  background: #f6f3fa;
+  color: #76658e;
+  border-radius: 7px;
+  font-size: 11px;
+}
+
+.pd-modal h3 {
+  font-size: 14px;
+  color: #302a3d;
+}
+
+.pd-instructions {
+  padding-left: 20px;
+  color: #777184;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.pd-feedback {
+  padding: 14px;
+  margin: 17px 0;
+  background: #f2f8f4;
+  border-radius: 9px;
+  color: #287b43;
+  font-size: 12px;
+}
+
+.pd-feedback p {
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+.pd-modal > label,
+.pd-file-input label {
+  display: block;
+  margin: 15px 0 7px;
+  color: #393346;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pd-modal textarea {
+  resize: vertical;
+}
+
+.pd-file-input small {
+  display: block;
+  margin-top: 8px;
+  color: #29945a;
+  font-size: 11px;
+}
+
+.pd-modal-submit {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Toast Message */
+
+.pd-toast {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  max-width: 380px;
+  padding: 14px 17px;
+  background: #ffffff;
+  border: 1px solid #e9e3f1;
+  border-radius: 10px;
+  color: #393346;
+  box-shadow: 0 8px 25px rgba(40, 30, 60, 0.12);
+  font-size: 12px;
+}
+
+.pd-toast button {
+  border: none;
+  background: transparent;
+  color: #777184;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .pd-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pd-feature-grid,
+  .pd-project-grid,
+  .pd-portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .pd-page {
+    padding: 16px;
+  }
+
+  .pd-heading {
+    padding: 20px;
+  }
+
+  .pd-heading h1 {
+    font-size: 22px;
+  }
+
+  .pd-heading-icon {
+    font-size: 30px;
+  }
+
+  .pd-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-performance {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pd-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-assignment-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pd-assignment-actions {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .pd-feature-grid,
+  .pd-project-grid,
+  .pd-portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-panel {
+    padding: 17px;
+  }
+
+  .pd-tabs button {
+    flex: 1 1 auto;
+  }
+
+  .pd-section-heading {
+    align-items: flex-start;
+  }
+
+  .pd-modal {
+    padding: 22px;
+  }
+}
+
+/* =================================
+   UPCOMING DEADLINES - WHITE DESIGN
+================================= */
+
+.pd-deadline-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.pd-deadline-item {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 20px;
+  background: #ffffff;
+  border: 1px solid #eeeaf3;
+  border-radius: 12px;
+  transition: all 0.25s ease;
+}
+
+.pd-deadline-item:hover {
+  transform: translateY(-3px);
+  border-color: #cfc0e6;
+  box-shadow: 0 7px 20px rgba(50, 35, 80, 0.07);
+}
+
+.pd-deadline-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pd-deadline-item strong {
+  color: #302a3d;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.pd-deadline-item div span {
+  color: #858092;
+  font-size: 12px;
+}
+
+.pd-deadline-status {
+  flex-shrink: 0;
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #fff4e7;
+  color: #c47b27;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.pd-deadline-item:has(.pd-deadline-status) {
+  min-height: 78px;
+}
+
+.pd-deadline-item:nth-child(2) .pd-deadline-status {
+  background: #edf4ff;
+  color: #3977b8;
+}
+
+@media (max-width: 700px) {
+  .pd-deadline-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =================================
+   PRACTICE NAVIGATION TABS
+================================= */
+
+.pd-tabs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin: 0 0 22px;
+  background: #ffffff;
+  border: 1px solid #eeeaf3;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(40, 30, 60, 0.03);
+}
+
+.pd-tabs button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 19px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #716b7d;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.pd-tabs button:hover {
+  background: #f8f6fc;
+  color: #7655b2;
+  border-color: #eee8f6;
+  transform: translateY(-2px);
+}
+
+.pd-tabs button.active {
+  background: #f2edfa;
+  color: #7655b2;
+  border-color: #e4d9f2;
+  box-shadow: 0 3px 9px rgba(128, 97, 188, 0.08);
+}
+
+.pd-tabs button.active::after {
+  content: "";
+  position: absolute;
+  bottom: -13px;
+  left: 20%;
+  width: 60%;
+  height: 3px;
+  border-radius: 5px;
+  background: #8061bc;
+}
+
+@media (max-width: 650px) {
+  .pd-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .pd-tabs button {
+    padding: 12px 8px;
+    font-size: 11px;
+  }
+
+  .pd-tabs button.active::after {
+    display: none;
+  }
+}
+
+/* =================================
+   YOUR PERFORMANCE - WHITE THEME
+================================= */
+
+.pd-performance {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 28px 30px;
+  margin-bottom: 25px;
+  background: #ffffff;
+  border: 1px solid #eeeaf3;
+  border-radius: 15px;
+  box-shadow: 0 3px 14px rgba(40, 30, 60, 0.03);
+  transition: box-shadow 0.25s ease;
+}
+
+.pd-performance:hover {
+  box-shadow: 0 8px 22px rgba(40, 30, 60, 0.06);
+}
+
+.pd-performance .pd-eyebrow {
+  color: #8061bc;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.pd-performance h2 {
+  color: #29243a;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 5px 0 9px;
+}
+
+.pd-performance p {
+  color: #858092;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.pd-performance-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #777184;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pd-performance-circle {
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 6px solid #eeeaf5;
+  border-top-color: #8061bc;
+  border-right-color: #8061bc;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+.pd-performance-circle:hover {
+  transform: rotate(12deg) scale(1.05);
+}
+
+.pd-performance-circle strong {
+  color: #29243a;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+@media (max-width: 650px) {
+  .pd-performance {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 21px;
+  }
+
+  .pd-performance-progress {
+    margin-top: 10px;
+  }
+}
+
+/* ===== PREMIUM ASSIGNMENT CARDS ===== */
+
+.pd-assignment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.pd-assignment-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 23px;
+  background: #ffffff;
+  border: 1px solid #eeeaf5;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.pd-assignment-card:hover {
+  border-color: #d8c8f2;
+  box-shadow: 0 9px 25px rgba(105, 76, 150, 0.08);
+  transform: translateY(-3px);
+}
+
+.pd-assignment-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  flex: 1;
+  min-width: 0;
+}
+
+.pd-assignment-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #f2edfb;
+  font-size: 22px;
+  transition: transform 0.3s ease;
+}
+
+.pd-assignment-card:hover .pd-assignment-icon {
+  transform: rotate(-7deg) scale(1.08);
+}
+
+.pd-assignment-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.pd-assignment-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.pd-assignment-title-row h3 {
+  margin: 0;
+  color: #302943;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.pd-assignment-info > p {
+  margin: 0 0 13px;
+  color: #858092;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.pd-assignment-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-bottom: 13px;
+}
+
+.pd-assignment-meta span {
+  color: #777184;
+  font-size: 12px;
+}
+
+.pd-assignment-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+
+.pd-assignment-skills span {
+  padding: 5px 11px;
+  border-radius: 20px;
+  background: #f5f2fa;
+  color: #7256a6;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.pd-status {
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.pd-status.pending {
+  background: #fff5e8;
+  color: #c17a25;
+}
+
+.pd-status.in-progress {
+  background: #edf3ff;
+  color: #4d73bd;
+}
+
+.pd-status.submitted {
+  background: #eaf5ff;
+  color: #3679b5;
+}
+
+.pd-status.reviewed {
+  background: #eaf7ef;
+  color: #39845a;
+}
+
+.pd-deadline {
+  display: inline-block;
+  color: #858092;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.pd-assignment-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  min-width: 135px;
+}
+
+.pd-view-btn,
+.pd-submit-btn {
+  padding: 10px 16px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.pd-view-btn {
+  background: #ffffff;
+  color: #7659ad;
+  border: 1px solid #dcd1ed;
+}
+
+.pd-view-btn:hover {
+  background: #f5f0fc;
+  border-color: #a88bd3;
+}
+
+.pd-assignment-actions .pd-submit-btn {
+  background: #8061bc;
+  color: #ffffff;
+  border: 1px solid #8061bc;
+}
+
+.pd-assignment-actions .pd-submit-btn:hover {
+  background: #6949a7;
+  box-shadow: 0 5px 14px rgba(105, 73, 167, 0.2);
+  transform: translateY(-2px);
+}
+
+.pd-waiting,
+.pd-reviewed {
+  font-size: 11px;
+  font-weight: 650;
+  text-align: center;
+  padding: 9px 5px;
+}
+
+.pd-waiting {
+  color: #4381b6;
+}
+
+.pd-reviewed {
+  color: #39845a;
+}
+
+@media (max-width: 700px) {
+  .pd-assignment-card {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 18px;
+  }
+
+  .pd-assignment-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .pd-assignment-actions button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 450px) {
+  .pd-assignment-main {
+    gap: 11px;
+  }
+
+  .pd-assignment-meta {
+    gap: 8px;
+  }
+
+  .pd-assignment-title-row h3 {
+    font-size: 14px;
+  }
+}
+
+/* ==========================================
+   PREMIUM DASHBOARD MOTION SYSTEM
+========================================== */
+
+/* Smooth page entrance */
+.pd-page {
+  animation: pdPageEnter 0.75s ease both;
+}
+
+@keyframes pdPageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Heading animation */
+.pd-heading {
+  position: relative;
+  overflow: hidden;
+  animation: pdSlideDown 0.7s ease both;
+}
+
+.pd-heading::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  right: 80px;
+  top: -110px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(190, 165, 230, 0.13), transparent 70%);
+  pointer-events: none;
+  animation: pdGlowFloat 6s ease-in-out infinite alternate;
+}
+
+@keyframes pdSlideDown {
+  from { opacity: 0; transform: translateY(-18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pdGlowFloat {
+  from { transform: translate(0, 0) scale(0.9); }
+  to { transform: translate(-25px, 25px) scale(1.2); }
+}
+
+/* Floating rocket */
+.pd-heading-icon {
+  position: relative;
+  z-index: 1;
+  animation: pdRocketFloat 3s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes pdRocketFloat {
+  0%, 100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-10px) rotate(5deg); }
+}
+
+/* Statistics cards - staggered entrance */
+.pd-stat-card {
+  animation: pdCardEnter 0.65s ease both;
+}
+
+.pd-stat-card:nth-child(1) { animation-delay: 0.10s; }
+.pd-stat-card:nth-child(2) { animation-delay: 0.20s; }
+.pd-stat-card:nth-child(3) { animation-delay: 0.30s; }
+.pd-stat-card:nth-child(4) { animation-delay: 0.40s; }
+
+@keyframes pdCardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Animated stat icons */
+.pd-stat-icon {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.pd-stat-card:hover .pd-stat-icon {
+  transform: rotate(-10deg) scale(1.12);
+  box-shadow: 0 5px 14px rgba(128, 97, 188, 0.12);
+}
+
+/* Stat number emphasis */
+.pd-stat-card h2 {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.pd-stat-card:hover h2 {
+  color: #8061bc;
+  transform: scale(1.08);
+  transform-origin: left center;
+}
+
+/* Performance section entrance */
+.pd-performance {
+  animation: pdPerformanceEnter 0.8s 0.35s ease both;
+}
+
+@keyframes pdPerformanceEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Performance circular animation */
+.pd-performance-circle {
+  animation: pdCircleReveal 1.3s 0.7s ease both;
+}
+
+.pd-performance-circle strong {
+  animation: pdNumberReveal 0.8s 1s ease both;
+}
+
+@keyframes pdCircleReveal {
+  from {
+    opacity: 0;
+    transform: rotate(-100deg) scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+}
+
+@keyframes pdNumberReveal {
+  from { opacity: 0; transform: scale(0.6); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Tabs entrance and interaction */
+.pd-tabs {
+  animation: pdSlideDown 0.65s 0.45s ease both;
+}
+
+.pd-tabs button {
+  transition: transform 0.25s ease, background 0.25s ease,
+    color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pd-tabs button:active {
+  transform: scale(0.96);
+}
+
+/* Content panels */
+.pd-panel {
+  animation: pdPanelEnter 0.55s ease both;
+}
+
+@keyframes pdPanelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Assignment cards staggered animation */
+.pd-assignment-card {
+  animation: pdAssignmentEnter 0.55s ease both;
+}
+
+.pd-assignment-card:nth-child(1) { animation-delay: 0.05s; }
+.pd-assignment-card:nth-child(2) { animation-delay: 0.10s; }
+.pd-assignment-card:nth-child(3) { animation-delay: 0.15s; }
+.pd-assignment-card:nth-child(4) { animation-delay: 0.20s; }
+.pd-assignment-card:nth-child(5) { animation-delay: 0.25s; }
+.pd-assignment-card:nth-child(6) { animation-delay: 0.30s; }
+.pd-assignment-card:nth-child(7) { animation-delay: 0.35s; }
+.pd-assignment-card:nth-child(8) { animation-delay: 0.40s; }
+
+@keyframes pdAssignmentEnter {
+  from {
+    opacity: 0;
+    transform: translateX(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Assignment icon motion */
+.pd-assignment-icon {
+  transition: transform 0.35s ease, background 0.35s ease;
+}
+
+.pd-assignment-card:hover .pd-assignment-icon {
+  background: #eae1f8;
+  transform: rotate(-8deg) scale(1.1);
+}
+
+/* Buttons */
+.pd-view-btn,
+.pd-submit-btn,
+.pd-feature-card button,
+.pd-project-card button {
+  position: relative;
+  overflow: hidden;
+}
+
+.pd-view-btn:active,
+.pd-submit-btn:active,
+.pd-feature-card button:active,
+.pd-project-card button:active {
+  transform: scale(0.96);
+}
+
+/* Deadline cards */
+.pd-deadline-item {
+  animation: pdCardEnter 0.55s ease both;
+}
+
+.pd-deadline-item:nth-child(1) { animation-delay: 0.1s; }
+.pd-deadline-item:nth-child(2) { animation-delay: 0.2s; }
+.pd-deadline-item:nth-child(3) { animation-delay: 0.3s; }
+.pd-deadline-item:nth-child(4) { animation-delay: 0.4s; }
+
+/* Challenge and project cards */
+.pd-feature-card,
+.pd-project-card,
+.pd-portfolio-card {
+  animation: pdCardEnter 0.6s ease both;
+  transition: transform 0.35s ease, box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+/* Modal entrance */
+.pd-modal-overlay {
+  animation: pdOverlayEnter 0.25s ease both;
+}
+
+.pd-modal {
+  animation: pdModalEnter 0.35s ease both;
+}
+
+@keyframes pdOverlayEnter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pdModalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Toast entrance */
+.pd-toast {
+  animation: pdToastEnter 0.4s ease both;
+}
+
+@keyframes pdToastEnter {
+  from {
+    opacity: 0;
+    transform: translateX(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Accessible motion settings */
+@media (prefers-reduced-motion: reduce) {
+  .pd-page *,
+  .pd-page *::before,
+  .pd-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================
+   PREMIUM ASSIGNMENT PROGRESS CARD
+========================================== */
+
+.pd-performance {
+  min-height: 190px;
+  padding: 30px 34px;
+  background: #ffffff;
+  border: 1px solid #eae4f3;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(85, 60, 130, 0.06);
+  gap: 30px;
+}
+
+.pd-performance > div:first-child {
+  flex: 1;
+}
+
+.pd-performance .pd-eyebrow {
+  color: #8061bc;
+  font-size: 11px;
+  letter-spacing: 1.7px;
+}
+
+.pd-performance h2 {
+  font-size: 24px;
+  margin: 7px 0 10px;
+}
+
+.pd-performance p {
+  max-width: 420px;
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+.pd-performance-progress {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-width: 225px;
+  padding: 15px 20px;
+  background: #faf8fd;
+  border: 1px solid #eee8f7;
+  border-radius: 15px;
+}
+
+.pd-performance-circle {
+  width: 88px;
+  height: 88px;
+  border: 7px solid #eee8f7;
+  border-top-color: #8061bc;
+  border-right-color: #8061bc;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(128, 97, 188, 0.10);
+}
+
+.pd-performance-circle strong {
+  font-size: 21px;
+  color: #7655b2;
+  font-weight: 800;
+}
+
+.pd-performance-progress > span {
+  display: block;
+  max-width: 110px;
+  color: #514766;
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+@media (max-width: 650px) {
+  .pd-performance {
+    padding: 22px;
+    gap: 18px;
+  }
+
+  .pd-performance-progress {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+/* ==========================================
+   PREMIUM MOTION & INTERACTION EFFECTS
+   7 CODE ARENA - PRACTICE DASHBOARD
+========================================== */
+
+/* 1. Smooth page entrance */
+.pd-page {
+  animation: pdPageReveal 0.8s cubic-bezier(.2,.7,.3,1) both;
+}
+
+@keyframes pdPageReveal {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 2. Heading floating glow */
+.pd-heading {
+  animation: pdHeadingReveal 0.8s ease both;
+}
+
+.pd-heading::after {
+  animation: pdAmbientGlow 7s ease-in-out infinite alternate;
+}
+
+@keyframes pdHeadingReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pdAmbientGlow {
+  from {
+    transform: translate(0, 0) scale(.9);
+    opacity: .5;
+  }
+  to {
+    transform: translate(-35px, 25px) scale(1.25);
+    opacity: 1;
+  }
+}
+
+/* 3. Floating heading icon */
+.pd-heading-icon {
+  animation: pdFloatingIcon 3s ease-in-out infinite;
+}
+
+@keyframes pdFloatingIcon {
+  0%, 100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(6deg);
+  }
+}
+
+/* 4. Statistics cards */
+.pd-stat-card {
+  animation: pdStatReveal .7s ease both;
+  transition: transform .35s ease, box-shadow .35s ease,
+    border-color .35s ease;
+}
+
+.pd-stat-card:nth-child(1) { animation-delay: .1s; }
+.pd-stat-card:nth-child(2) { animation-delay: .2s; }
+.pd-stat-card:nth-child(3) { animation-delay: .3s; }
+.pd-stat-card:nth-child(4) { animation-delay: .4s; }
+
+@keyframes pdStatReveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.pd-stat-card:hover {
+  transform: translateY(-7px);
+  border-color: #d8c8f2;
+  box-shadow: 0 14px 30px rgba(105, 76, 150, .10);
+}
+
+.pd-stat-icon {
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.pd-stat-card:hover .pd-stat-icon {
+  transform: rotate(-12deg) scale(1.13);
+  box-shadow: 0 6px 16px rgba(128, 97, 188, .16);
+}
+
+/* 5. Performance card entrance and hover */
+.pd-performance {
+  position: relative;
+  overflow: hidden;
+  animation: pdPerformanceReveal .9s .3s ease both;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.pd-performance::before {
+  content: "";
+  position: absolute;
+  top: -80%;
+  left: -45%;
+  width: 35%;
+  height: 260%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(196, 177, 230, .15),
+    transparent
+  );
+  transform: rotate(25deg);
+  animation: pdShine 6s 1.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes pdPerformanceReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pdShine {
+  0%, 65% {
+    left: -45%;
+  }
+  100% {
+    left: 125%;
+  }
+}
+
+.pd-performance:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(105, 76, 150, .10);
+}
+
+/* 6. Animated progress ring */
+.pd-performance-circle {
+  position: relative;
+  animation: pdRingReveal 1.2s .7s cubic-bezier(.2,.7,.3,1) both;
+  transition: box-shadow .35s ease, border-color .35s ease;
+}
+
+@keyframes pdRingReveal {
+  from {
+    opacity: 0;
+    transform: rotate(-120deg) scale(.65);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+}
+
+.pd-performance-circle:hover {
+  box-shadow: 0 0 0 8px rgba(128, 97, 188, .08),
+    0 8px 22px rgba(128, 97, 188, .15);
+}
+
+.pd-performance-circle strong {
+  animation: pdPercentageReveal .8s 1s ease both;
+}
+
+@keyframes pdPercentageReveal {
+  from {
+    opacity: 0;
+    transform: scale(.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 7. Progress label */
+.pd-performance-progress > span {
+  animation: pdLabelReveal .7s 1.1s ease both;
+}
+
+@keyframes pdLabelReveal {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 8. Navigation tabs */
+.pd-tabs {
+  animation: pdTabReveal .7s .4s ease both;
+}
+
+@keyframes pdTabReveal {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pd-tabs button {
+  transition: all .3s ease;
+}
+
+.pd-tabs button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 14px rgba(128, 97, 188, .10);
+}
+
+.pd-tabs button.active {
+  box-shadow: 0 5px 16px rgba(128, 97, 188, .12);
+}
+
+/* 9. Assignment card movement */
+.pd-assignment-card {
+  animation: pdAssignmentReveal .65s ease backwards;
+  transition: transform .35s ease, box-shadow .35s ease,
+    border-color .35s ease;
+}
+
+.pd-assignment-card:nth-child(1) { animation-delay: .05s; }
+.pd-assignment-card:nth-child(2) { animation-delay: .12s; }
+.pd-assignment-card:nth-child(3) { animation-delay: .19s; }
+.pd-assignment-card:nth-child(4) { animation-delay: .26s; }
+.pd-assignment-card:nth-child(5) { animation-delay: .33s; }
+.pd-assignment-card:nth-child(6) { animation-delay: .40s; }
+.pd-assignment-card:nth-child(7) { animation-delay: .47s; }
+.pd-assignment-card:nth-child(8) { animation-delay: .54s; }
+
+@keyframes pdAssignmentReveal {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.pd-assignment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 26px rgba(105, 76, 150, .09);
+  border-color: #d7c6f0;
+}
+
+/* 10. Assignment icon motion */
+.pd-assignment-icon {
+  transition: transform .35s ease, background .35s ease;
+}
+
+.pd-assignment-card:hover .pd-assignment-icon {
+  transform: rotate(-10deg) scale(1.12);
+  background: #eae1f8;
+}
+
+/* 11. Buttons */
+.pd-view-btn,
+.pd-submit-btn,
+.pd-feature-card button,
+.pd-project-card button {
+  position: relative;
+  overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease,
+    background .3s ease;
+}
+
+.pd-view-btn:hover,
+.pd-submit-btn:hover,
+.pd-feature-card button:hover,
+.pd-project-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(105, 76, 150, .17);
+}
+
+.pd-view-btn:active,
+.pd-submit-btn:active,
+.pd-feature-card button:active,
+.pd-project-card button:active {
+  transform: scale(.96);
+}
+
+/* 12. Upcoming deadline cards */
+.pd-deadline-item {
+  animation: pdDeadlineReveal .65s ease backwards;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.pd-deadline-item:nth-child(1) { animation-delay: .1s; }
+.pd-deadline-item:nth-child(2) { animation-delay: .2s; }
+.pd-deadline-item:nth-child(3) { animation-delay: .3s; }
+.pd-deadline-item:nth-child(4) { animation-delay: .4s; }
+
+@keyframes pdDeadlineReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pd-deadline-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(105, 76, 150, .08);
+}
+
+/* 13. Challenge and project cards */
+.pd-feature-card,
+.pd-project-card,
+.pd-portfolio-card {
+  animation: pdStatReveal .7s ease backwards;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.pd-feature-card:hover,
+.pd-project-card:hover,
+.pd-portfolio-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 13px 28px rgba(105, 76, 150, .10);
+}
+
+/* 14. Modal movement */
+.pd-modal-overlay {
+  animation: pdOverlayReveal .25s ease both;
+}
+
+.pd-modal {
+  animation: pdModalReveal .4s cubic-bezier(.2,.7,.3,1) both;
+}
+
+@keyframes pdOverlayReveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pdModalReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* 15. Toast slide */
+.pd-toast {
+  animation: pdToastReveal .4s ease both;
+}
+
+@keyframes pdToastReveal {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 16. Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .pd-page *,
+  .pd-page *::before,
+  .pd-page *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ==========================================
+   7CODEARENA - FINAL PRACTICE MODAL FIX
+========================================== */
+
+/* Assignment action buttons */
+.pd-assignment-actions {
+  position: relative;
+  z-index: 5;
+  pointer-events: auto;
+}
+
+.pd-assignment-actions button {
+  position: relative;
+  z-index: 6;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.pd-view-btn,
+.pd-submit-btn {
+  pointer-events: auto !important;
+  cursor: pointer !important;
+}
+
+/* Modal is rendered directly inside document.body */
+.pd-modal-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 999999 !important;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+
+  overflow-y: auto;
+  background: rgba(35, 29, 46, 0.48);
+  backdrop-filter: blur(5px);
+
+  pointer-events: auto !important;
+}
+
+.pd-modal {
+  position: relative !important;
+  z-index: 1000000 !important;
+
+  width: 100%;
+  max-width: 560px;
+  max-height: 90vh;
+
+  padding: 30px;
+  overflow-y: auto;
+
+  background: #ffffff;
+  border: 1px solid #eeeaf3;
+  border-radius: 18px;
+
+  box-shadow: 0 20px 65px rgba(35, 29, 46, 0.20);
+
+  pointer-events: auto !important;
+}
+
+/* Modal headings */
+.pd-modal h2 {
+  margin: 8px 0 12px;
+  color: #302a3d;
+  font-size: 22px;
+}
+
+.pd-modal h3 {
+  margin-top: 22px;
+  margin-bottom: 10px;
+  color: #302a3d;
+  font-size: 15px;
+}
+
+.pd-modal > p {
+  color: #858092;
+  line-height: 1.7;
+}
+
+/* Close button */
+.pd-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  z-index: 10;
+
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #f5f1fa;
+  color: #7655b2;
+
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.pd-close:hover {
+  background: #ebe3f6;
+}
+
+/* Modal form fields */
+.pd-modal input,
+.pd-modal select,
+.pd-modal textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 14px;
+  pointer-events: auto;
+}
+
+.pd-modal input[type="file"] {
+  padding: 12px;
+  background: #faf8fd;
+}
+
+.pd-modal > label,
+.pd-file-input label {
+  display: block;
+  margin: 17px 0 8px;
+  color: #393346;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.pd-modal-submit {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 20px;
+}
+
+/* Feedback */
+.pd-feedback {
+  padding: 15px;
+  margin: 18px 0;
+  border-radius: 10px;
+  background: #eff8f1;
+  color: #287b43;
+}
+
+/* Toast */
+.pd-toast {
+  position: fixed !important;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1000001 !important;
+
+  max-width: min(380px, calc(100vw - 32px));
+  pointer-events: auto;
+}
+
+/* Focus accessibility */
+.pd-modal button:focus-visible,
+.pd-modal input:focus-visible,
+.pd-modal select:focus-visible,
+.pd-modal textarea:focus-visible {
+  outline: 3px solid rgba(128, 97, 188, 0.25);
+  outline-offset: 2px;
+}
+
+/* Mobile modal */
+@media (max-width: 600px) {
+  .pd-modal-overlay {
+    align-items: flex-start;
+    padding: 14px;
+  }
+
+  .pd-modal {
+    max-height: 94vh;
+    padding: 23px 18px;
+    margin: auto 0;
+  }
+
+  .pd-modal h2 {
+    font-size: 19px;
+  }
+
+  .pd-toast {
+    right: 12px;
+    bottom: 12px;
+  }
+}

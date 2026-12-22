@@ -1,0 +1,400 @@
+
+/* =========================================
+   7CODEARENA - PREMIUM LIGHT SIDEBAR
+   Lavender + Purple + Cyan Theme
+========================================= */
+
+.sidebar {
+  width: 245px;
+  min-width: 245px;
+  min-height: 100vh;
+  height: 100%;
+  box-sizing: border-box;
+
+  padding: 24px 17px;
+
+  background: linear-gradient(
+    180deg,
+    #f5efff 0%,
+    #f9f7ff 55%,
+    #eefaff 100%
+  );
+
+  border-right: 1px solid #e8def5;
+
+  box-shadow: 3px 0 15px rgba(80, 55, 120, 0.05);
+
+  transition: background 0.3s ease;
+}
+
+/* BRAND */
+
+.sidebar-logo {
+  padding: 0 3px 28px;
+  margin-bottom: 10px;
+}
+
+.sidebar-logo h2 {
+  margin: 0 0 7px;
+
+  color: #302344;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.sidebar-logo p {
+  margin: 0;
+
+  color: #756d83;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* MENU */
+
+.sidebar-menu {
+  width: 100%;
+}
+
+.menu-heading {
+  margin: 10px 0 16px;
+  padding: 0 3px;
+
+  color: #9285a5;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+/* MENU LIST */
+
+.sidebar-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-menu li {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* MENU LINKS */
+
+.sidebar-menu li a {
+  position: relative;
+
+  width: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+
+  display: flex;
+  align-items: center;
+
+  box-sizing: border-box;
+  border-radius: 11px;
+
+  color: #554568;
+  background: transparent;
+
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+}
+
+/* HOVER */
+
+.sidebar-menu li a:hover {
+  color: #8054d8;
+  background: #eee6fc;
+  transform: translateX(3px);
+}
+
+/* ACTIVE MENU */
+
+.sidebar-menu li a.active {
+  color: #ffffff;
+
+  background: linear-gradient(
+    110deg,
+    #9065e5,
+    #7650ca
+  );
+
+  font-weight: 700;
+
+  box-shadow: 0 4px 12px rgba(128, 84, 216, 0.2);
+}
+
+/* ACTIVE HOVER */
+
+.sidebar-menu li a.active:hover {
+  color: #ffffff;
+
+  background: linear-gradient(
+    110deg,
+    #8054d8,
+    #6942ba
+  );
+
+  transform: translateX(2px);
+}
+
+/* FOCUS ACCESSIBILITY */
+
+.sidebar-menu li a:focus-visible {
+  outline: 2px solid #8054d8;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+.app-layout.dark-mode .sidebar {
+  background: linear-gradient(
+    180deg,
+    #292033 0%,
+    #242036 55%,
+    #202c3a 100%
+  );
+
+  border-right-color: #393044;
+}
+
+.app-layout.dark-mode .sidebar-logo h2 {
+  color: #ffffff;
+}
+
+.app-layout.dark-mode .sidebar-logo p {
+  color: #c0b5d1;
+}
+
+.app-layout.dark-mode .menu-heading {
+  color: #a99bbd;
+}
+
+.app-layout.dark-mode .sidebar-menu li a {
+  color: #e8e0f3;
+}
+
+.app-layout.dark-mode .sidebar-menu li a:hover {
+  color: #d4bdff;
+  background: rgba(144, 101, 229, 0.15);
+}
+
+.app-layout.dark-mode .sidebar-menu li a.active {
+  color: #ffffff;
+  background: linear-gradient(
+    110deg,
+    #9065e5,
+    #7048c4
+  );
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+  .sidebar {
+    width: 220px;
+    min-width: 220px;
+    padding: 20px 13px;
+  }
+
+  .sidebar-logo h2 {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    height: auto;
+
+    padding: 17px 14px;
+
+    border-right: none;
+    border-bottom: 1px solid #e8def5;
+  }
+
+  .sidebar-logo {
+    padding-bottom: 15px;
+    margin-bottom: 5px;
+  }
+
+  .sidebar-menu ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .sidebar-menu li a {
+    min-height: 40px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   7CODEARENA - SIDEBAR FINAL THEME FIX
+   Dashboard Matching Colors
+========================================= */
+
+.sidebar {
+  background: linear-gradient(
+    180deg,
+    #f8f6ff 0%,
+    #f5f3ff 60%,
+    #f0f9fc 100%
+  ) !important;
+
+  border-right: 1px solid #e5def2 !important;
+  box-shadow: 3px 0 15px rgba(73, 48, 120, 0.05);
+}
+
+/* BRAND */
+
+.sidebar-logo h2 {
+  color: #302344 !important;
+  font-weight: 800;
+}
+
+.sidebar-logo p {
+  color: #756d83 !important;
+}
+
+/* MENU HEADING */
+
+.sidebar-menu .menu-heading {
+  color: #88799e !important;
+  font-weight: 750;
+  letter-spacing: 1.1px;
+}
+
+/* ALL MENU LINKS */
+
+.sidebar .sidebar-menu ul li a {
+  color: #514263 !important;
+  background: transparent !important;
+
+  opacity: 1 !important;
+  filter: none !important;
+
+  font-size: 13px;
+  font-weight: 650;
+  border-radius: 10px;
+
+  transition: all 0.25s ease;
+}
+
+/* HOVER */
+
+.sidebar .sidebar-menu ul li a:hover {
+  color: #7546c7 !important;
+  background: #eae2fa !important;
+  transform: translateX(3px);
+}
+
+/* ACTIVE MENU */
+
+.sidebar .sidebar-menu ul li a.active {
+  color: #ffffff !important;
+
+  background: linear-gradient(
+    105deg,
+    #7941d5 0%,
+    #6741bd 55%,
+    #5149c5 100%
+  ) !important;
+
+  font-weight: 750;
+
+  box-shadow: 0 4px 12px rgba(103, 65, 189, 0.22);
+}
+
+/* ACTIVE HOVER */
+
+.sidebar .sidebar-menu ul li a.active:hover {
+  color: #ffffff !important;
+
+  background: linear-gradient(
+    105deg,
+    #7040c9,
+    #5140ad
+  ) !important;
+}
+
+/* MENU SPACING */
+
+.sidebar .sidebar-menu ul {
+  gap: 7px !important;
+}
+
+.sidebar .sidebar-menu ul li {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* DARK MODE */
+
+.app-layout.dark-mode .sidebar {
+  background: linear-gradient(
+    180deg,
+    #292033,
+    #202c3a
+  ) !important;
+}
+
+.app-layout.dark-mode .sidebar .sidebar-menu ul li a {
+  color: #eee6ff !important;
+}
+
+.app-layout.dark-mode .sidebar .sidebar-menu ul li a:hover {
+  color: #d4bdff !important;
+  background: rgba(144, 101, 229, 0.16) !important;
+}
+
+.app-layout.dark-mode .sidebar .sidebar-menu ul li a.active {
+  color: #ffffff !important;
+  background: linear-gradient(
+    105deg,
+    #9065e5,
+    #5149c5
+  ) !important;
+}
+/* FIX: FULL SIDEBAR BACKGROUND */
+
+.app-layout {
+  min-height: 100vh;
+  background: #f8f6ff;
+}
+
+.app-layout .sidebar {
+  height: 100vh !important;
+  min-height: 100vh !important;
+
+  background: linear-gradient(
+    180deg,
+    #f8f6ff 0%,
+    #f5f3ff 60%,
+    #f0f9fc 100%
+  ) !important;
+}
+
+/* Main menu ke neeche bhi same background */
+.app-layout .sidebar-menu {
+  background: transparent !important;
+  flex: 1;
+}
