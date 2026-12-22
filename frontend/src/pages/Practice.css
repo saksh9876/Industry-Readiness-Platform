@@ -2292,3 +2292,647 @@
     bottom: 12px;
   }
 }
+
+/* =========================================
+   7 CODE ARENA - PRACTICE DARK MODE
+   Premium Purple + Navy Theme
+========================================= */
+
+:is(
+  body.dark-mode,
+  body.dark,
+  body.dark-theme,
+  .dark-mode,
+  .dark,
+  .dark-theme,
+  [data-theme="dark"],
+  [data-bs-theme="dark"]
+) .pd-page {
+  --pd-bg: #171426;
+  --pd-card: #252039;
+  --pd-card-hover: #302746;
+  --pd-border: #45385d;
+  --pd-text: #f4efff;
+  --pd-muted: #b9aecb;
+  --pd-purple: #a78bfa;
+
+  background: var(--pd-bg) !important;
+  color: var(--pd-text) !important;
+}
+
+/* Page Heading */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-heading {
+  background: linear-gradient(120deg, #29213e, #252b43) !important;
+  border: 1px solid var(--pd-border, #45385d) !important;
+  color: #f4efff !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-heading h1,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-heading p {
+  color: #f4efff !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-eyebrow {
+  color: #bda5ff !important;
+}
+
+/* Statistics Cards */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-stat-card {
+  background: #252039 !important;
+  border: 1px solid #45385d !important;
+  color: #f4efff !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, .2) !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-stat-card span,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-stat-card h2,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-stat-card small {
+  color: #f4efff !important;
+}
+
+/* Learning Journey */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-performance {
+  background: linear-gradient(120deg, #29213e, #252b43) !important;
+  border: 1px solid #51436b !important;
+  color: #f4efff !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-performance h2,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-performance p,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-progress-info strong,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-progress-info span,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-progress-info small {
+  color: #f4efff !important;
+}
+
+/* Tabs */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-tabs button {
+  background: #29223d !important;
+  color: #d8cce9 !important;
+  border: 1px solid #51436b !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-tabs button.active {
+  background: linear-gradient(135deg, #8758d5, #6041b5) !important;
+  color: #ffffff !important;
+  border-color: #9870e9 !important;
+}
+
+/* Main Panels */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-panel {
+  background: #201b31 !important;
+  border: 1px solid #45385d !important;
+  color: #f4efff !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-section-heading h2,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-section-heading p {
+  color: #f4efff !important;
+}
+
+/* Filters */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-filters input,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-filters select {
+  background: #29233b !important;
+  color: #f4efff !important;
+  border: 1px solid #51436b !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page input::placeholder {
+  color: #aa9dbd !important;
+}
+
+/* Assignment Cards */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-assignment-card,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-feature-card,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-project-card,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-portfolio-card {
+  background: #29233c !important;
+  border: 1px solid #493c61 !important;
+  color: #f4efff !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, .18) !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-assignment-card h3,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-feature-card h3,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-project-card h3,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-portfolio-card h3 {
+  color: #f5efff !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-assignment-info p,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-feature-card p,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-project-card p {
+  color: #c0b5d1 !important;
+}
+
+/* Skills and Meta */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-assignment-skills span,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-project-skills {
+  background: #3a2e52 !important;
+  color: #d9c9ff !important;
+  border: 1px solid #55436f !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-assignment-meta span {
+  color: #c8bdd8 !important;
+}
+
+/* Buttons */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-view-btn {
+  background: #38304d !important;
+  color: #e8dcff !important;
+  border: 1px solid #69558a !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-submit-btn,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-feature-card button,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-project-card button {
+  background: linear-gradient(135deg, #895bd8, #6242b7) !important;
+  color: #ffffff !important;
+  border: none !important;
+}
+
+/* Deadlines */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-deadline-item {
+  background: #29233c !important;
+  border: 1px solid #493c61 !important;
+  color: #f4efff !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-deadline-item strong,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-deadline-item span {
+  color: #eee6ff !important;
+}
+
+/* Empty State */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-page .pd-empty {
+  color: #e9dfff !important;
+}
+
+/* Modals - Portal is rendered outside pd-page */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal {
+  background: #252039 !important;
+  color: #f4efff !important;
+  border: 1px solid #594775 !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal h2,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal h3,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal p,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal label {
+  color: #f4efff !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal input,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal select,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal textarea {
+  background: #191629 !important;
+  color: #ffffff !important;
+  border: 1px solid #594775 !important;
+}
+
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal input::placeholder,
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal textarea::placeholder {
+  color: #aa9dbd !important;
+}
+
+/* Modal Close Button */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-modal .pd-close {
+  color: #ffffff !important;
+  background: #403451 !important;
+  border: 1px solid #65527d !important;
+}
+
+/* Toast */
+:is(body.dark-mode, body.dark, body.dark-theme, .dark-mode, .dark, .dark-theme, [data-theme="dark"])
+.pd-toast {
+  background: #302447 !important;
+  color: #ffffff !important;
+  border: 1px solid #7256a3 !important;
+}
+/* =========================================
+   YOUR LEARNING JOURNEY - DARK MODE
+========================================= */
+
+:is(
+  body.dark-mode,
+  body.dark,
+  body.dark-theme,
+  .dark-mode,
+  .dark,
+  .dark-theme,
+  [data-theme="dark"]
+) .pd-page .pd-performance {
+  background: linear-gradient(
+    120deg,
+    #211a35 0%,
+    #29213f 55%,
+    #252b43 100%
+  ) !important;
+
+  border: 1px solid #574477 !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Heading and Description */
+:is(
+  body.dark-mode,
+  body.dark,
+  body.dark-theme,
+  .dark-mode,
+  .dark,
+  .dark-theme,
+  [data-theme="dark"]
+) .pd-page .pd-performance h2 {
+  color: #ffffff !important;
+}
+
+:is(
+  body.dark-mode,
+  body.dark,
+  body.dark-theme,
+  .dark-mode,
+  .dark,
+  .dark-theme,
+  [data-theme="dark"]
+) .pd-page .pd-performance p {
+  color: #c9bddb !important;
+}
+
+/* Small Label */
+:is(
+  body.dark-mode,
+  body.dark,
+  body.dark-theme,
+  .dark-mode,
+  .dark,
+  .dark-theme,
+  [data-theme="dark"]
+) .pd-page .pd-performance .pd-eyebrow {
+  color: #c4a5ff !important;
+}
+
+/* Progress Information */
+:is(
+  body.dark-mode,
+  body.dark,
+  body.dark-theme,
+  .dark-mode,
+  .dark,
+  .dark-theme,
+  [data-theme="dark"]
+) .pd-page .pd-progress-info strong {
+  color: #ffffff !important;
+}
+
+:is(
+  body.dark-mode,
+  body.dark,
+  body.dark-theme,
+  .dark-mode,
+  .dark,
+  .dark-theme,
+  [data-theme="dark"]
+) .pd-page .pd-progress-info span,
+:is(
+  body.dark-mode,
+  body.dark,
+  body.dark-theme,
+  .dark-mode,
+  .dark,
+  .dark-theme,
+  [data-theme="dark"]
+) .pd-page .pd-progress-info small {
+  color: #c9bddb !important;
+}
+
+/* Progress Circle */
+:is(
+  body.dark-mode,
+  body.dark,
+  body.dark-theme,
+  .dark-mode,
+  .dark,
+  .dark-theme,
+  [data-theme="dark"]
+) .pd-page .pd-performance-circle {
+  color: #ffffff !important;
+  background-color: #302449;
+}
+/* LEARNING JOURNEY TEXT VISIBILITY FIX */
+
+.pd-performance .pd-progress-info {
+  display: flex !important;
+  flex-direction: column;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.pd-performance .pd-progress-info strong {
+  display: block !important;
+  color: #ffffff !important;
+  font-size: 16px;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.pd-performance .pd-progress-info span {
+  display: block !important;
+  color: #e2d8f5 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.pd-performance .pd-progress-info small {
+  display: block !important;
+  color: #c4b5fd !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+/* FIX: LEARNING JOURNEY PROGRESS TEXT */
+
+.pd-performance-progress {
+  display: flex !important;
+  align-items: center;
+  gap: 24px;
+  overflow: visible !important;
+}
+
+.pd-progress-info {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+  color: #ffffff !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.pd-progress-info strong,
+.pd-progress-info span,
+.pd-progress-info small {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #ffffff !important;
+  position: relative;
+  z-index: 2;
+}
+
+.pd-progress-info strong {
+  font-size: 28px !important;
+}
+
+.pd-progress-info span {
+  font-size: 15px !important;
+}
+
+.pd-progress-info small {
+  font-size: 13px !important;
+  color: #d8c9f5 !important;
+}
+/* =====================================
+   LEARNING JOURNEY - TEXT VISIBILITY FIX
+===================================== */
+
+.pd-performance {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 30px !important;
+  overflow: visible !important;
+}
+
+.pd-performance > div:first-child {
+  flex: 1 1 55% !important;
+  min-width: 0 !important;
+}
+
+.pd-performance-progress {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 18px !important;
+  flex: 1 1 45% !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+}
+
+.pd-progress-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  gap: 9px !important;
+  flex: 1 !important;
+  min-width: 150px !important;
+  width: auto !important;
+  height: auto !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  overflow: visible !important;
+  position: relative !important;
+  z-index: 5 !important;
+}
+
+.pd-progress-info strong {
+  display: block !important;
+  color: #ffffff !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+}
+
+.pd-progress-info span {
+  display: block !important;
+  color: #e9ddff !important;
+  font-size: 14px !important;
+}
+
+.pd-progress-info small {
+  display: block !important;
+  color: #c4b5fd !important;
+  font-size: 13px !important;
+}
+
+.pd-performance-circle {
+  flex-shrink: 0 !important;
+}
+
+@media (max-width: 650px) {
+  .pd-performance {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .pd-performance-progress {
+    width: 100% !important;
+  }
+}
+/* FIX: PROGRESS CARD TEXT COLOR */
+
+.pd-performance .pd-performance-progress {
+  background: #ffffff !important;
+  border-radius: 18px;
+}
+
+.pd-performance .pd-progress-info {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 9px !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.pd-performance .pd-progress-info strong {
+  color: #302447 !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+}
+
+.pd-performance .pd-progress-info span {
+  color: #625675 !important;
+  font-size: 14px !important;
+}
+
+.pd-performance .pd-progress-info small {
+  color: #8057c9 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+/* FINAL FIX - ASSIGNMENT PROGRESS TEXT */
+
+.pd-page .pd-performance .pd-performance-progress .pd-progress-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  width: auto !important;
+  min-width: 180px !important;
+  height: auto !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  overflow: visible !important;
+  position: relative !important;
+}
+
+.pd-page .pd-performance .pd-performance-progress .pd-progress-info > strong {
+  display: block !important;
+  position: static !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #302447 !important;
+  -webkit-text-fill-color: #302447 !important;
+  font-size: 18px !important;
+  line-height: 1.5 !important;
+  font-weight: 800 !important;
+}
+
+.pd-page .pd-performance .pd-performance-progress .pd-progress-info > span {
+  display: block !important;
+  color: #625675 !important;
+  -webkit-text-fill-color: #625675 !important;
+  opacity: 1 !important;
+  font-size: 14px !important;
+}
+
+.pd-page .pd-performance .pd-performance-progress .pd-progress-info > small {
+  display: block !important;
+  color: #8057c9 !important;
+  -webkit-text-fill-color: #8057c9 !important;
+  opacity: 1 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+/* =====================================
+   UPCOMING DEADLINES - STATUS TEXT FIX
+===================================== */
+
+.pd-page .pd-deadline-item .pd-deadline-status {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 85px !important;
+  padding: 8px 14px !important;
+  border-radius: 30px !important;
+
+  color: #302447 !important;
+  -webkit-text-fill-color: #302447 !important;
+
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+
+  opacity: 1 !important;
+  visibility: visible !important;
+  text-shadow: none !important;
+}
+
+/* Pending */
+.pd-page .pd-deadline-item .pd-deadline-status {
+  background: #f3e8ff !important;
+}
+
+/* Better text visibility in dark mode */
+.pd-page .pd-deadline-item .pd-deadline-status * {
+  color: #302447 !important;
+  -webkit-text-fill-color: #302447 !important;
+}

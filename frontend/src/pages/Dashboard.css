@@ -3935,228 +3935,775 @@
   color: #ffffff !important;
 }
 
-/* ==========================================
-   7CODEARENA - FIXED DASHBOARD THEMES
-========================================== */
+/* =========================================
+   SKILLS DEVELOPMENT - LAYOUT FIX
+========================================= */
 
-/* Smooth theme transition */
-.tg-dashboard,
-.tg-dashboard .tg-panel,
-.tg-dashboard .tg-stat-card,
-.tg-dashboard .tg-skill-card,
-.tg-dashboard .recent-activities,
-.tg-dashboard .activity-item {
-  transition:
-    background-color 0.3s ease,
-    color 0.3s ease,
-    border-color 0.3s ease,
-    box-shadow 0.3s ease;
+/* Skills section spacing */
+.tg-skills-panel {
+  min-width: 0;
 }
 
-/* ================= LIGHT MODE ================= */
+.tg-skill-section {
+  width: 100%;
+  margin-top: 24px;
+}
 
-.app-layout:not(.dark-mode) .tg-dashboard {
-  background: #f7f5fb !important;
+.tg-skill-section-heading {
+  width: 100%;
+  min-height: 72px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 15px 20px;
+  border-radius: 14px;
+  margin-bottom: 16px;
+}
+
+.tg-skill-section-heading > span {
+  font-size: 27px;
+  flex-shrink: 0;
+}
+
+.tg-skill-section-heading h3 {
+  margin: 0 0 5px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.tg-skill-section-heading p {
+  margin: 0;
+  font-size: 12px;
+}
+
+/* Role and common skill grids */
+.tg-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+}
+
+/* MERN card: full-width horizontal layout */
+.tg-skill-section:first-of-type .tg-skills-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.tg-skill-card.role-skill-card {
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr) 170px;
+  grid-template-areas:
+    "icon title button"
+    "icon subtitle button"
+    "icon progress button"
+    "icon status button";
+  align-items: center;
+  column-gap: 18px;
+  row-gap: 7px;
+  width: 100%;
+  min-height: 145px;
+  box-sizing: border-box;
+  padding: 20px;
+  text-align: left;
+}
+
+.role-skill-card .tg-skill-icon {
+  grid-area: icon;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  font-size: 31px;
+  margin: 0;
+}
+
+.role-skill-card h4 {
+  grid-area: title;
+  margin: 0;
+  font-size: 16px;
+}
+
+.role-skill-card p {
+  grid-area: subtitle;
+  margin: 0;
+  font-size: 12px;
+}
+
+.role-skill-card .tg-skill-progress {
+  grid-area: progress;
+  width: 100%;
+  margin: 3px 0;
+}
+
+.role-skill-card > span {
+  grid-area: status;
+  font-size: 11px;
+}
+
+.role-skill-card > button {
+  grid-area: button;
+  width: 100%;
+  min-height: 42px;
+  align-self: center;
+}
+
+/* Common skill cards */
+.common-skill-card {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+  padding: 18px 15px;
+}
+
+.common-skill-card .tg-skill-icon {
+  align-self: center;
+  margin: 0 auto 12px;
+}
+
+.common-skill-card h4 {
+  min-height: 38px;
+  margin: 0 0 7px;
+  font-size: 14px;
+}
+
+.common-skill-card p {
+  min-height: 32px;
+  margin: 0 0 13px;
+  font-size: 11px;
+}
+
+.common-skill-card .tg-skill-progress {
+  width: 100%;
+  margin-top: auto;
+  margin-bottom: 9px;
+}
+
+.common-skill-card > span {
+  margin-bottom: 12px;
+  font-size: 11px;
+}
+
+.common-skill-card > button {
+  width: 100%;
+  min-height: 38px;
+}
+
+/* View all row */
+.tg-skill-view-all {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .tg-skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tg-skill-card.role-skill-card {
+    grid-template-columns: 58px minmax(0, 1fr);
+    grid-template-areas:
+      "icon title"
+      "icon subtitle"
+      "progress progress"
+      "status status"
+      "button button";
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .tg-skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tg-skill-card.role-skill-card {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "icon"
+      "title"
+      "subtitle"
+      "progress"
+      "status"
+      "button";
+    text-align: center;
+    justify-items: center;
+  }
+
+  .role-skill-card > button {
+    max-width: 220px;
+  }
+
+  .tg-skill-section-heading {
+    padding: 13px;
+  }
+}
+
+/* =========================================
+   FINAL SKILLS SECTION CORRECTIONS
+========================================= */
+
+/* Role-based skills: use complete available width */
+.tg-skill-section:has(.role-skill-card) .tg-skills-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+.tg-skill-card.role-skill-card {
+  width: 100% !important;
+  min-height: 135px;
+  display: grid !important;
+  grid-template-columns: 65px minmax(0, 1fr) 180px !important;
+  grid-template-areas:
+    "icon title button"
+    "icon subtitle button"
+    "icon progress button"
+    "icon status button" !important;
+  align-items: center;
+  text-align: left;
+  gap: 7px 18px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.role-skill-card .tg-skill-icon {
+  grid-area: icon;
+}
+
+.role-skill-card h4 {
+  grid-area: title;
+}
+
+.role-skill-card p {
+  grid-area: subtitle;
+}
+
+.role-skill-card .tg-skill-progress {
+  grid-area: progress;
+}
+
+.role-skill-card > span {
+  grid-area: status;
+}
+
+.role-skill-card > button {
+  grid-area: button;
+  width: 100%;
+}
+
+/* Heading banner text visibility */
+.tg-skill-section-heading h3 {
   color: #302447 !important;
+  font-size: 15px;
+  font-weight: 700;
 }
 
-.app-layout:not(.dark-mode) .tg-panel,
-.app-layout:not(.dark-mode) .tg-stat-card,
-.app-layout:not(.dark-mode) .tg-skill-card,
-.app-layout:not(.dark-mode) .recent-activities {
-  background: #ffffff !important;
+.tg-skill-section-heading p {
+  color: #655b70 !important;
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .tg-skill-card.role-skill-card {
+    grid-template-columns: 1fr !important;
+    grid-template-areas:
+      "icon"
+      "title"
+      "subtitle"
+      "progress"
+      "status"
+      "button" !important;
+    text-align: center;
+    justify-items: center;
+  }
+}
+
+/* =========================================
+   FIX: SKILL SECTION HEADING TEXT VISIBILITY
+========================================= */
+
+.tg-skill-section-heading,
+.tg-skill-section-heading > div {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.tg-skill-section-heading h3,
+.tg-skill-section-heading > div > h3 {
   color: #302447 !important;
-  border-color: #eee8f6 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.5 !important;
+  display: block !important;
 }
 
-.app-layout:not(.dark-mode) .tg-dashboard h2,
-.app-layout:not(.dark-mode) .tg-dashboard h3,
-.app-layout:not(.dark-mode) .tg-dashboard h4,
-.app-layout:not(.dark-mode) .tg-dashboard .activity-item h4 {
-  color: #302447 !important;
+.tg-skill-section-heading p,
+.tg-skill-section-heading > div > p {
+  color: #62566f !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  display: block !important;
 }
 
-.app-layout:not(.dark-mode) .tg-dashboard p {
+.tg-skill-section-heading > span {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* FORCE SHOW SKILL SECTION HEADINGS */
+
+.tg-skill-section-heading.role-heading,
+.tg-skill-section-heading.common-heading {
+  display: flex !important;
+  align-items: center !important;
+  background: #eee5ff !important;
+  min-height: 75px !important;
+  padding: 16px 22px !important;
+  position: relative !important;
+  overflow: visible !important;
+}
+
+.tg-skill-section-heading.role-heading h3,
+.tg-skill-section-heading.common-heading h3 {
+  display: block !important;
+  color: #302044 !important;
+  -webkit-text-fill-color: #302044 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+  line-height: 1.5 !important;
+  position: relative !important;
+  z-index: 5 !important;
+  margin: 0 0 4px !important;
+}
+
+.tg-skill-section-heading.role-heading p,
+.tg-skill-section-heading.common-heading p {
+  display: block !important;
+  color: #655b70 !important;
+  -webkit-text-fill-color: #655b70 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  position: relative !important;
+  z-index: 5 !important;
+  margin: 0 !important;
+}
+
+.tg-skill-section-heading > div {
+  display: block !important;
+  flex: 1 !important;
+  min-width: 0 !important;
+  position: relative !important;
+  z-index: 5 !important;
+}
+
+/* =========================================
+   FIX: RECENT ACTIVITIES TEXT VISIBILITY
+========================================= */
+
+.recent-activities {
+  display: block !important;
+  width: 100%;
+  padding: 24px !important;
+  margin-top: 20px;
+  background: #292238 !important;
+  border: 1px solid #453957 !important;
+  border-radius: 16px;
+  color: #ffffff !important;
+  box-sizing: border-box;
+}
+
+.recent-activities h2 {
+  display: block !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 19px !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  margin: 0 0 8px !important;
+}
+
+.recent-activities .activity-subtitle {
+  display: block !important;
+  color: #bdb3ce !important;
+  -webkit-text-fill-color: #bdb3ce !important;
+  font-size: 13px !important;
+  opacity: 1 !important;
+  margin-bottom: 18px !important;
+}
+
+.recent-activities .activity-item {
+  display: flex !important;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 15px 0;
+  border-bottom: 1px solid #453957;
+  color: #ffffff !important;
+  box-sizing: border-box;
+}
+
+.recent-activities .activity-item:last-child {
+  border-bottom: none;
+}
+
+.recent-activities .activity-icon {
+  display: grid !important;
+  place-items: center;
+  min-width: 42px;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #403451;
+  font-size: 20px;
+}
+
+.recent-activities .activity-item h4 {
+  display: block !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  opacity: 1 !important;
+  margin: 0 0 5px !important;
+}
+
+.recent-activities .activity-item p {
+  display: block !important;
+  color: #bdb3ce !important;
+  -webkit-text-fill-color: #bdb3ce !important;
+  font-size: 12px !important;
+  opacity: 1 !important;
+  margin: 0 !important;
+}
+
+.recent-activities .activity-time {
+  margin-left: auto;
+  color: #c4a6ff !important;
+  -webkit-text-fill-color: #c4a6ff !important;
+  font-size: 12px !important;
+  white-space: nowrap;
+  opacity: 1 !important;
+}
+
+@media (max-width: 600px) {
+  .recent-activities {
+    padding: 16px !important;
+  }
+
+  .recent-activities .activity-item {
+    gap: 9px;
+  }
+}
+
+/* =========================================
+   RECENT ACTIVITIES - VISIBILITY FIX
+========================================= */
+
+.tg-dashboard .recent-activities {
+  display: block !important;
+  width: 100%;
+  min-width: 0;
+  padding: 21px;
+  margin-top: 0;
+  background: #ffffff;
+  border: 1px solid #eee8f6;
+  border-radius: 16px;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.tg-dashboard .recent-activities h2 {
+  display: block;
+  color: #302447;
+  font-size: 17px;
+  margin: 0 0 6px;
+}
+
+.tg-dashboard .activity-subtitle {
+  display: block;
   color: #817990;
+  font-size: 12px;
+  margin: 0 0 16px;
 }
 
-/* ================= DARK MODE ================= */
-
-.app-layout.dark-mode .tg-dashboard {
-  background: transparent !important;
-  color: #f3edff !important;
+.tg-dashboard .activity-item {
+  display: flex !important;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 14px 0;
+  border-bottom: 1px solid #f0ebf6;
+  visibility: visible !important;
+  opacity: 1 !important;
 }
 
-/* Main cards */
-.app-layout.dark-mode .tg-dashboard .tg-panel,
-.app-layout.dark-mode .tg-dashboard .tg-stat-card,
-.app-layout.dark-mode .tg-dashboard .tg-skill-card,
-.app-layout.dark-mode .tg-dashboard .recent-activities {
-  background: #272136 !important;
-  color: #f3edff !important;
-  border: 1px solid #403650 !important;
-  box-shadow: 0 5px 18px #00000020 !important;
+.tg-dashboard .activity-item:last-child {
+  border-bottom: none;
 }
 
-/* Keep welcome banner gradient */
-.app-layout.dark-mode .tg-dashboard .tg-welcome {
-  background: linear-gradient(
-    115deg,
-    #49336f,
-    #7956b8 60%,
-    #a68bd6
-  ) !important;
+.tg-dashboard .activity-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #f0eaff;
+  font-size: 19px;
+}
+
+.tg-dashboard .activity-item h4 {
+  color: #302447;
+  font-size: 13px;
+  margin: 0 0 5px;
+}
+
+.tg-dashboard .activity-item p {
+  color: #817990;
+  font-size: 11px;
+  margin: 0;
+}
+
+.tg-dashboard .activity-time {
+  margin-left: auto;
+  flex-shrink: 0;
+  color: #8b7ca2;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+@media (max-width: 500px) {
+  .tg-dashboard .activity-item {
+    flex-wrap: wrap;
+  }
+
+  .tg-dashboard .activity-time {
+    margin-left: 55px;
+  }
+}
+
+/* =========================================
+   RECENT ACTIVITIES - FINAL TEXT & ALIGNMENT FIX
+========================================= */
+
+.tg-dashboard .recent-activities {
+  background: #29213a !important;
   color: #ffffff !important;
 }
 
-/* Headings */
-.app-layout.dark-mode .tg-dashboard h1,
-.app-layout.dark-mode .tg-dashboard h2,
-.app-layout.dark-mode .tg-dashboard h3,
-.app-layout.dark-mode .tg-dashboard h4,
-.app-layout.dark-mode .tg-dashboard strong {
-  color: #f5efff !important;
-}
-
-/* Paragraphs and descriptions */
-.app-layout.dark-mode .tg-dashboard p,
-.app-layout.dark-mode .tg-dashboard span,
-.app-layout.dark-mode .tg-dashboard small,
-.app-layout.dark-mode .tg-dashboard .activity-time {
-  color: #c9bddc;
-}
-
-/* Skill section headings */
-.app-layout.dark-mode .tg-dashboard .common-heading {
-  background: linear-gradient(100deg, #203d34, #285343) !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .role-heading {
-  background: linear-gradient(100deg, #382b52, #493765) !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .tg-skill-section-heading h3,
-.app-layout.dark-mode .tg-dashboard .tg-skill-section-heading p {
-  color: #f5efff !important;
-}
-
-/* MERN card */
-.app-layout.dark-mode .tg-dashboard .tg-mern-role-card {
-  background: #272136 !important;
-  border-color: #403650 !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .tg-mern-role-content h3 {
-  color: #f5efff !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .tg-mern-role-content p {
-  color: #c9bddc !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .tg-mern-role-icon,
-.app-layout.dark-mode .tg-dashboard .tg-mern-role-badge {
-  background: #403451 !important;
-  color: #d9c4ff !important;
-}
-
-/* Recent activity */
-.app-layout.dark-mode .tg-dashboard .activity-item {
-  background: #30283e !important;
-  border-color: #403650 !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .activity-item:hover {
-  background: #3a304b !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .activity-item h4 {
-  color: #f5efff !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .activity-icon {
-  background: #403451 !important;
-}
-
-/* Progress bars and charts */
-.app-layout.dark-mode .tg-dashboard .tg-skill-progress {
-  background: #484052 !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .tg-chart-lines span {
-  border-color: #514362 !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .tg-chart-column > span,
-.app-layout.dark-mode .tg-dashboard .tg-chart-y {
-  color: #c9bddc !important;
-}
-
-/* Calendar */
-.app-layout.dark-mode .tg-dashboard .tg-calendar-days button {
-  color: #e5dcf2 !important;
-}
-
-.app-layout.dark-mode .tg-dashboard .tg-calendar-days button:hover,
-.app-layout.dark-mode .tg-dashboard .tg-calendar-days button.has-event:not(.selected) {
-  background: #403451 !important;
+.tg-dashboard .recent-activities h2 {
   color: #ffffff !important;
+  text-align: left !important;
+  font-size: 19px !important;
 }
 
-/* Activity circle */
-.app-layout.dark-mode .tg-dashboard .tg-activity-inner {
-  background: #272136 !important;
-  color: #ffffff !important;
+.tg-dashboard .recent-activities .activity-subtitle {
+  color: #c7bdd8 !important;
+  text-align: left !important;
 }
 
-/* Dropdowns */
-.app-layout.dark-mode .tg-dashboard .tg-header-dropdown {
-  background: #30283e !important;
-  color: #ffffff !important;
-  border-color: #514362 !important;
+.tg-dashboard .recent-activities .activity-item {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 14px !important;
+  width: 100% !important;
+  min-height: 76px;
+  padding: 12px 15px !important;
+  margin-bottom: 10px;
+  background: #ffffff !important;
+  border: 1px solid #eee8f6 !important;
+  border-radius: 13px !important;
+  text-align: left !important;
 }
 
-.app-layout.dark-mode .tg-dashboard .tg-header-dropdown strong,
-.app-layout.dark-mode .tg-dashboard .tg-header-dropdown h3 {
-  color: #ffffff !important;
+.tg-dashboard .recent-activities .activity-icon {
+  flex: 0 0 44px !important;
+  width: 44px !important;
+  height: 44px !important;
+  display: grid !important;
+  place-items: center !important;
+  border-radius: 12px !important;
+  font-size: 21px !important;
+  background: #f0eaff !important;
 }
 
-.app-layout.dark-mode .tg-dashboard .tg-header-dropdown small {
-  color: #c9bddc !important;
+.tg-dashboard .recent-activities .activity-item > div {
+  flex: 1 !important;
+  min-width: 0 !important;
+  text-align: left !important;
 }
 
-.app-layout.dark-mode .tg-dashboard .tg-search-input-wrap,
-.app-layout.dark-mode .tg-dashboard .tg-notification-item {
-  background: #272136 !important;
-  border-color: #514362 !important;
+.tg-dashboard .recent-activities .activity-item h4 {
+  color: #302447 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  margin: 0 0 5px !important;
 }
 
-.app-layout.dark-mode .tg-dashboard .tg-search-input-wrap input,
-.app-layout.dark-mode .tg-dashboard .tg-search-result strong,
-.app-layout.dark-mode .tg-dashboard .tg-notification-text strong {
-  color: #ffffff !important;
+.tg-dashboard .recent-activities .activity-item p {
+  color: #766b85 !important;
+  font-size: 12px !important;
+  text-align: left !important;
+  margin: 0 !important;
 }
 
-.app-layout.dark-mode .tg-dashboard .tg-search-result {
-  background: #30283e !important;
+.tg-dashboard .recent-activities .activity-time {
+  flex: 0 0 auto !important;
+  margin-left: auto !important;
+  color: #8057c9 !important;
+  background: #f0eaff !important;
+  padding: 7px 10px !important;
+  border-radius: 8px !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  white-space: nowrap !important;
 }
 
-.app-layout.dark-mode .tg-dashboard .tg-search-result:hover,
-.app-layout.dark-mode .tg-dashboard .tg-notification-item:hover {
-  background: #403451 !important;
+.tg-dashboard .recent-activities .activity-item:last-child {
+  margin-bottom: 0;
 }
 
-/* Buttons */
-.app-layout.dark-mode .tg-dashboard .tg-text-btn,
-.app-layout.dark-mode .tg-dashboard .tg-calendar-navigation button,
-.app-layout.dark-mode .tg-dashboard .tg-skill-card button {
-  background: #403451 !important;
-  color: #e3d3ff !important;
-  border-color: #57476d !important;
+/* DARK MODE - LAST RECENT ACTIVITY TEXT FIX */
+
+.tg-dashboard .recent-activities .activity-item:last-child h4 {
+  color: #302447 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-weight: 700 !important;
 }
 
-.app-layout.dark-mode .tg-dashboard .tg-text-btn:hover,
-.app-layout.dark-mode .tg-dashboard .tg-skill-card button:hover {
-  background: #8057c9 !important;
-  color: #ffffff !important;
+.tg-dashboard .recent-activities .activity-item:last-child p {
+  color: #625675 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.tg-dashboard .recent-activities .activity-item:last-child .activity-time {
+  color: #7044b5 !important;
+  background: #eee5ff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Ensure last activity text stays readable */
+.tg-dashboard .recent-activities .activity-item:last-child > div {
+  color: #302447 !important;
+  text-align: left !important;
+}
+
+/* =========================================
+   FIX: RECENT ACTIVITIES - MISSING TITLES
+========================================= */
+
+.tg-dashboard .recent-activities .activity-item h4 {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #302447 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 1.5 !important;
+  margin: 0 0 5px !important;
+  text-align: left !important;
+  -webkit-text-fill-color: #302447 !important;
+}
+
+.tg-dashboard .recent-activities .activity-item p {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #766b85 !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+  text-align: left !important;
+}
+
+.tg-dashboard .recent-activities .activity-item > div {
+  display: block !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+/* =========================================
+   RECENT ACTIVITIES - HIGH VISIBILITY
+========================================= */
+
+.tg-dashboard .recent-activities .activity-item {
+  min-height: 88px !important;
+  padding: 15px 17px !important;
+  gap: 15px !important;
+  background: #ffffff !important;
+  border: 1px solid #e5dcef !important;
+}
+
+.tg-dashboard .recent-activities .activity-item > div {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  flex: 1 !important;
+  min-width: 0 !important;
+}
+
+.tg-dashboard .recent-activities .activity-item > div > h4 {
+  display: block !important;
+  color: #241735 !important;
+  -webkit-text-fill-color: #241735 !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+  line-height: 1.5 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  margin: 0 0 5px !important;
+}
+
+.tg-dashboard .recent-activities .activity-item > div > p {
+  display: block !important;
+  color: #554766 !important;
+  -webkit-text-fill-color: #554766 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  margin: 0 !important;
+}
+
+.tg-dashboard .recent-activities .activity-time {
+  color: #6035a0 !important;
+  -webkit-text-fill-color: #6035a0 !important;
+  background: #eee5ff !important;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  padding: 9px 12px !important;
+  border-radius: 9px !important;
+}
+
+.tg-dashboard .recent-activities .activity-icon {
+  width: 48px !important;
+  height: 48px !important;
+  font-size: 23px !important;
 }

@@ -407,3 +407,224 @@
     padding: 25px 16px;
   }
 }
+
+/* ==========================================================
+   7CODEARENA - TRAINING GROUND
+   PREMIUM DARK MODE
+========================================================== */
+
+/* Supports common dark-mode class and data-theme selectors */
+
+:is(
+  body.dark-mode,
+  body.dark,
+  .dark-mode,
+  .dark,
+  [data-theme="dark"]
+) .training-home {
+
+  --primary: #b99aff;
+  --primary-dark: #d0baff;
+  --primary-light: #382957;
+  --lavender: #29213a;
+  --cyan: #172f3b;
+  --text: #f4edff;
+  --muted: #c0b5d2;
+  --border: #493b5d;
+  --white: #292238;
+
+  color: var(--text) !important;
+  background: linear-gradient(
+    135deg,
+    #151323 0%,
+    #1c192d 55%,
+    #17242e 100%
+  ) !important;
+}
+
+/* HEADER */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .training-label,
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .track-label {
+  color: #c5a9ff !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .training-heading h1,
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .section-heading h2 {
+  color: #f5edff !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .training-heading p,
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .section-heading p {
+  color: #c0b5d2 !important;
+}
+
+/* MERN LEARNING TRACK */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .learning-track {
+  background:
+    radial-gradient(circle at 85% 35%, #594184 0, transparent 30%),
+    radial-gradient(circle at 15% 100%, #20505b 0, transparent 32%),
+    linear-gradient(115deg, #302344, #252039 55%, #19313b) !important;
+
+  border: 1px solid #594572 !important;
+  box-shadow: 0 12px 35px #00000030 !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .track-content h2 {
+  color: #f2eaff !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .track-content p {
+  color: #d0c5df !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .track-details {
+  color: #e0d4f0 !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .mern-symbol {
+  background: #eee7ff !important;
+  border-color: #ffffff !important;
+}
+
+/* PRIMARY BUTTON */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .primary-button {
+  background: linear-gradient(135deg, #956bdf, #7046bd) !important;
+  color: #ffffff !important;
+}
+
+/* SECTION BUTTON */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .text-button {
+  color: #c3a6ff !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .text-button:hover {
+  color: #e0d0ff !important;
+}
+
+/* BRANCH AND JOURNEY CARDS */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .branch-card,
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .journey-card {
+  background: #292238 !important;
+  border: 1px solid #493b5d !important;
+  box-shadow: 0 6px 20px #00000025 !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .branch-card:hover,
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .journey-card:hover {
+  background: #322746 !important;
+  border-color: #9b7bd0 !important;
+  box-shadow: 0 14px 30px #00000040 !important;
+}
+
+/* CARD ICONS */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .branch-icon {
+  background: #3b2d55 !important;
+  color: #d0b7ff !important;
+}
+
+/* CARD TEXT */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .branch-number {
+  color: #b9a8d0 !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .branch-card h3,
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .journey-card h3 {
+  color: #f2eaff !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .branch-card p,
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .journey-card p {
+  color: #c2b7d2 !important;
+}
+
+/* BRANCH FOOTER BUTTONS */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .branch-footer {
+  color: #c8badb !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .branch-footer button,
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .journey-card button {
+  background: #3b2b55 !important;
+  color: #d6c1ff !important;
+  border: 1px solid #5c477b !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .branch-footer button:hover,
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .journey-card button:hover {
+  background: #8054d8 !important;
+  color: #ffffff !important;
+  border-color: #8054d8 !important;
+}
+
+/* LEARNING JOURNEY */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .journey-card > span {
+  color: #d2baff !important;
+}
+
+/* FOOTER BANNER */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .training-footer {
+  background:
+    radial-gradient(circle at 90% 20%, #20505b 0, transparent 30%),
+    linear-gradient(110deg, #302344, #252039) !important;
+
+  border: 1px solid #55436d !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .training-footer h2 {
+  color: #d2baff !important;
+}
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home .training-footer p {
+  color: #c4b8d5 !important;
+}
+
+/* ACCESSIBILITY */
+
+:is(body.dark-mode, body.dark, .dark-mode, .dark, [data-theme="dark"])
+.training-home button:focus-visible {
+  outline: 2px solid #c5a9ff;
+  outline-offset: 3px;
+}

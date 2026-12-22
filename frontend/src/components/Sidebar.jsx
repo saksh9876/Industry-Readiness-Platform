@@ -14,6 +14,10 @@ function Sidebar() {
     { name: "Certificates", path: "/certificates" },
   ];
 
+  const learningMenu = [
+    { name: "Study Resources", path: "/resources" },
+  ];
+
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">
@@ -35,6 +39,24 @@ function Sidebar() {
                 }
               >
                 {item.name}
+              </NavLink>
+            </li>
+          ))}
+        </ul>
+
+        <p className="menu-heading">LEARNING LIBRARY</p>
+
+        <ul>
+          {learningMenu.map((item) => (
+            <li key={item.path}>
+              <NavLink
+                to={item.path}
+                end
+                className={({ isActive }) =>
+                  isActive ? "active" : ""
+                }
+              >
+                📚 {item.name}
               </NavLink>
             </li>
           ))}

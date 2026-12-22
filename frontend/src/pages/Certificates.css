@@ -1432,3 +1432,452 @@
     margin: 10mm;
   }
 }
+
+/* =====================================================
+   7CODEARENA - CERTIFICATES PREMIUM DARK MODE
+   Theme: html[data-theme="dark"]
+===================================================== */
+
+html[data-theme="dark"] .certificates-page {
+  --cert-purple: #b49aff;
+  --cert-purple-dark: #9b7cf0;
+  --cert-text: #eeeafa;
+  --cert-muted: #aaa3bd;
+  --cert-border: #39334c;
+
+  background: #151321;
+  color: #eeeafa;
+}
+
+/* HERO */
+
+html[data-theme="dark"] .certificate-hero {
+  background: linear-gradient(110deg, #302345 0%, #29243e 48%, #193541 100%);
+  border: 1px solid #443957;
+}
+
+html[data-theme="dark"] .certificate-hero h1 {
+  color: #f0eaff;
+}
+
+html[data-theme="dark"] .certificate-hero h1 span,
+html[data-theme="dark"] .certificate-eyebrow,
+html[data-theme="dark"] .certificate-small-label {
+  color: #b49aff;
+}
+
+html[data-theme="dark"] .certificate-hero-content > p {
+  color: #c1b9d1;
+}
+
+/* HERO CERTIFICATE ILLUSTRATION */
+
+html[data-theme="dark"] .hero-certificate-paper {
+  background: #fdfbf4;
+  color: #36304c;
+}
+
+html[data-theme="dark"] .hero-floating-badge {
+  background: #302744;
+  color: #d2c2ff;
+  border: 1px solid #51416f;
+}
+
+/* STATS */
+
+html[data-theme="dark"] .certificate-stat-card {
+  background: #211e30;
+  border-color: #39334c;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.16);
+}
+
+html[data-theme="dark"] .certificate-stat-card h2 {
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-stat-card p {
+  color: #aaa3bd;
+}
+
+html[data-theme="dark"] .certificate-stat-icon.purple {
+  background: #382b53;
+}
+
+html[data-theme="dark"] .certificate-stat-icon.blue {
+  background: #20384e;
+}
+
+html[data-theme="dark"] .certificate-stat-icon.orange {
+  background: #493522;
+}
+
+html[data-theme="dark"] .certificate-stat-icon.green {
+  background: #1e4035;
+}
+
+/* SECTION HEADINGS */
+
+html[data-theme="dark"] .certificate-section-heading h2 {
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-section-heading p {
+  color: #aaa3bd;
+}
+
+/* FILTER */
+
+html[data-theme="dark"] .certificate-filter {
+  background: #282337;
+}
+
+html[data-theme="dark"] .certificate-filter button {
+  color: #b5aec5;
+}
+
+html[data-theme="dark"] .certificate-filter button.active {
+  background: #44345f;
+  color: #d7c7ff;
+  box-shadow: none;
+}
+
+/* CERTIFICATE CARDS */
+
+html[data-theme="dark"] .certificate-card {
+  background: #211e30;
+  border-color: #39334c;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.17);
+}
+
+html[data-theme="dark"] .certificate-card:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+}
+
+/* LOCKED CERTIFICATE OVERLAY */
+
+html[data-theme="dark"] .certificate-lock-overlay {
+  background: rgba(15, 13, 25, 0.55);
+}
+
+html[data-theme="dark"] .certificate-lock-overlay span {
+  background: #302a40;
+  color: #eeeafa;
+}
+
+/* CARD BODY */
+
+html[data-theme="dark"] .certificate-card-title-row h3 {
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-category {
+  color: #b49aff;
+}
+
+html[data-theme="dark"] .status-earned {
+  color: #7ce0b3;
+  background: #194333;
+}
+
+html[data-theme="dark"] .status-locked {
+  color: #c0b8d1;
+  background: #393347;
+}
+
+html[data-theme="dark"] .certificate-description {
+  color: #b5aec5;
+}
+
+html[data-theme="dark"] .certificate-earned-info {
+  background: #193c30;
+  color: #8ce2b8;
+}
+
+html[data-theme="dark"] .certificate-requirement {
+  background: #191727;
+  border: 1px solid #39334c;
+}
+
+html[data-theme="dark"] .certificate-requirement > span {
+  color: #b49aff;
+}
+
+html[data-theme="dark"] .certificate-requirement p {
+  color: #b5aec5;
+}
+
+/* CARD BUTTONS */
+
+html[data-theme="dark"] .certificate-view-btn,
+html[data-theme="dark"] .certificate-unlock-btn {
+  background: #342a49;
+  border-color: #51416e;
+  color: #d1c0ff;
+}
+
+html[data-theme="dark"] .certificate-view-btn:hover,
+html[data-theme="dark"] .certificate-unlock-btn:hover {
+  background: #43345e;
+}
+
+html[data-theme="dark"] .certificate-download-btn {
+  background: #7453d0;
+  color: #fff;
+}
+
+/* EMPTY STATE */
+
+html[data-theme="dark"] .certificate-empty {
+  background: #211e30;
+  border-color: #51446d;
+}
+
+html[data-theme="dark"] .certificate-empty h3 {
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-empty p {
+  color: #aaa3bd;
+}
+
+/* HOW TO EARN */
+
+html[data-theme="dark"] .certificate-step {
+  background: #211e30;
+  border-color: #39334c;
+}
+
+html[data-theme="dark"] .certificate-step-number {
+  color: #55496e;
+}
+
+html[data-theme="dark"] .certificate-step h3 {
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-step p {
+  color: #b5aec5;
+}
+
+/* VERIFICATION */
+
+html[data-theme="dark"] .certificate-verify-section {
+  background: linear-gradient(110deg, #302345, #193541);
+  border-color: #443957;
+}
+
+html[data-theme="dark"] .certificate-verify-icon {
+  background: #3c3156;
+  color: #c4adff;
+}
+
+html[data-theme="dark"] .certificate-verify-content h2 {
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-verify-content > p {
+  color: #c0b8d0;
+}
+
+html[data-theme="dark"] .certificate-verify-form input {
+  background: #211e30;
+  border-color: #49405c;
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-verify-form input::placeholder {
+  color: #8e879f;
+}
+
+html[data-theme="dark"] .certificate-verify-form input:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.12);
+}
+
+/* MILESTONE JOURNEY AND PROJECT REVIEW */
+
+html[data-theme="dark"] .certificate-assessment-status,
+html[data-theme="dark"] .certificate-review-section {
+  background: linear-gradient(110deg, #302345, #193541);
+  border-color: #493b61;
+}
+
+html[data-theme="dark"] .assessment-status-icon,
+html[data-theme="dark"] .review-icon {
+  background: #40335d;
+}
+
+html[data-theme="dark"] .certificate-assessment-status h3,
+html[data-theme="dark"] .certificate-review-section h2 {
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-assessment-status p,
+html[data-theme="dark"] .certificate-review-section p {
+  color: #c0b8d0;
+}
+
+/* PROCESS AND SUBMISSION */
+
+html[data-theme="dark"] .certificate-process-section,
+html[data-theme="dark"] .certificate-submit-section {
+  background: #211e30;
+  border-color: #39334c;
+}
+
+html[data-theme="dark"] .certificate-progress-track {
+  background: #39334b;
+}
+
+html[data-theme="dark"] .certificate-milestone {
+  background: #272337;
+  border-color: #403951;
+}
+
+html[data-theme="dark"] .milestone-done {
+  background: #19392f;
+  border-color: #326b54;
+}
+
+html[data-theme="dark"] .milestone-number {
+  background: #3c3057;
+  color: #d1bdff;
+}
+
+html[data-theme="dark"] .milestone-content h3 {
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .milestone-content p {
+  color: #b5aec5;
+}
+
+html[data-theme="dark"] .milestone-status {
+  color: #b5aec5;
+}
+
+html[data-theme="dark"] .milestone-done .milestone-status {
+  color: #79dfad;
+}
+
+html[data-theme="dark"] .certificate-demo-note {
+  color: #aaa3bd;
+}
+
+/* PROJECT FORM */
+
+html[data-theme="dark"] .project-form-field label {
+  color: #e7e0f3;
+}
+
+html[data-theme="dark"] .project-form-field input,
+html[data-theme="dark"] .certificate-verify-form input {
+  background: #191727;
+  border-color: #49405c;
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .project-form-field input::placeholder {
+  color: #8e879f;
+}
+
+html[data-theme="dark"] .project-form-field input:disabled {
+  background: #302b3d;
+  color: #aaa3bd;
+}
+
+html[data-theme="dark"] .project-form-field input:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.12);
+}
+
+/* SUBMISSION MESSAGES */
+
+html[data-theme="dark"] .certificate-form-message {
+  background: #49351f;
+  color: #f4c77d;
+}
+
+html[data-theme="dark"] .certificate-submitted-message {
+  background: #193d30;
+  color: #86e1b3;
+}
+
+html[data-theme="dark"] .review-approved {
+  background: #194333;
+  color: #83dfb1;
+}
+
+html[data-theme="dark"] .review-pending {
+  background: #49391f;
+  color: #f2cb7c;
+}
+
+html[data-theme="dark"] .review-not-submitted {
+  background: #393347;
+  color: #c5bbd7;
+}
+
+/* MODAL */
+
+html[data-theme="dark"] .certificate-modal {
+  background: #211e30;
+  border: 1px solid #49405c;
+}
+
+html[data-theme="dark"] .certificate-modal-close {
+  background: #393149;
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-modal-heading h2 {
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-modal-heading > span {
+  color: #b49aff;
+}
+
+html[data-theme="dark"] .certificate-requirement-modal {
+  background: #191727;
+}
+
+html[data-theme="dark"] .certificate-requirement-modal h3 {
+  color: #eeeafa;
+}
+
+html[data-theme="dark"] .certificate-requirement-modal p {
+  color: #b5aec5;
+}
+
+html[data-theme="dark"] .certificate-requirement-modal h4 {
+  color: #b49aff;
+}
+
+/* PRINT AREA - KEEP CERTIFICATE WHITE */
+
+html[data-theme="dark"] .certificate-print-area {
+  background: #191727;
+}
+
+html[data-theme="dark"] .print-certificate-border {
+  background: #fff;
+  color: #36304c;
+}
+
+/* BOTTOM NOTE */
+
+html[data-theme="dark"] .certificate-bottom-note {
+  color: #aaa3bd;
+}
+
+html[data-theme="dark"] .certificate-bottom-note span {
+  color: #b49aff;
+}
+
+/* RESPONSIVE - THEME ONLY */
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme="dark"] .certificates-page * {
+    transition: none !important;
+  }
+}

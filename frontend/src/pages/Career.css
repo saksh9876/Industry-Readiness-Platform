@@ -1233,3 +1233,341 @@
     width: 100%;
   }
 }
+
+/* =====================================================
+   CAREER ROADMAP - PREMIUM DARK MODE
+   Uses Layout.jsx: html[data-theme="dark"]
+===================================================== */
+
+html[data-theme="dark"] .career-page {
+  --career-primary: #a78bfa;
+  --career-primary-dark: #8b6de0;
+  --career-purple-light: #30264b;
+  --career-cyan: #193b45;
+  --career-text: #eeeaf8;
+  --career-muted: #aaa3bd;
+  --career-border: #39334c;
+  --career-white: #211d2d;
+
+  background: #151321;
+  color: #eeeaf8;
+}
+
+/* HERO */
+
+html[data-theme="dark"] .career-hero {
+  background: linear-gradient(115deg, #29213f 0%, #1d303b 55%, #352333 100%);
+  border-color: #403653;
+}
+
+html[data-theme="dark"] .career-hero h1,
+html[data-theme="dark"] .career-section-heading h2 {
+  color: #f0eaff;
+}
+
+html[data-theme="dark"] .career-hero-content > p {
+  color: #c0b9d0;
+}
+
+html[data-theme="dark"] .career-hero-tags span {
+  background: #302744;
+  border-color: #51416f;
+  color: #d2c2ff;
+}
+
+html[data-theme="dark"] .career-orbit {
+  background: #302944;
+  color: #c5b4ff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* COMMON TEXT */
+
+html[data-theme="dark"] .career-section-heading p,
+html[data-theme="dark"] .career-muted {
+  color: #aaa3bd;
+}
+
+html[data-theme="dark"] .career-kicker,
+html[data-theme="dark"] .career-eyebrow {
+  color: #b49aff;
+}
+
+/* CARDS AND PANELS */
+
+html[data-theme="dark"] .career-progress-panel,
+html[data-theme="dark"] .career-milestone-card,
+html[data-theme="dark"] .career-phase-card,
+html[data-theme="dark"] .career-project-card,
+html[data-theme="dark"] .career-routine-card,
+html[data-theme="dark"] .career-additional-card,
+html[data-theme="dark"] .career-resource-card,
+html[data-theme="dark"] .career-assessment-card,
+html[data-theme="dark"] .career-quiz-card,
+html[data-theme="dark"] .career-result-card,
+html[data-theme="dark"] .career-resume-card {
+  background: #211e30;
+  border-color: #39334c;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.16);
+}
+
+/* PROGRESS */
+
+html[data-theme="dark"] .career-progress-top h3,
+html[data-theme="dark"] .career-progress-top > strong,
+html[data-theme="dark"] .career-progress-bottom {
+  color: #b9a4ff;
+}
+
+html[data-theme="dark"] .career-progress-track,
+html[data-theme="dark"] .career-phase-progress,
+html[data-theme="dark"] .career-quiz-progress {
+  background: #39334b;
+}
+
+/* PHASE CARDS */
+
+html[data-theme="dark"] .career-phase-card.active {
+  border-color: #7660ad;
+  box-shadow: 0 7px 23px rgba(0, 0, 0, 0.22);
+}
+
+html[data-theme="dark"] .career-phase-header {
+  background: #211e30;
+}
+
+html[data-theme="dark"] .career-phase-icon,
+html[data-theme="dark"] .career-chevron,
+html[data-theme="dark"] .career-resume-icon {
+  background: #342a4c;
+  color: #c2adff;
+}
+
+html[data-theme="dark"] .career-phase-title strong,
+html[data-theme="dark"] .career-project-card h3,
+html[data-theme="dark"] .career-routine-card h3,
+html[data-theme="dark"] .career-additional-card h3,
+html[data-theme="dark"] .career-resource-card h3,
+html[data-theme="dark"] .career-assessment-card h3,
+html[data-theme="dark"] .career-result-card h3,
+html[data-theme="dark"] .career-resume-content h3 {
+  color: #eee9fa;
+}
+
+html[data-theme="dark"] .career-phase-title > span,
+html[data-theme="dark"] .career-phase-duration,
+html[data-theme="dark"] .career-phase-count {
+  color: #aaa3bd;
+}
+
+html[data-theme="dark"] .career-phase-body {
+  background: #191727;
+}
+
+html[data-theme="dark"] .career-topic-item,
+html[data-theme="dark"] .career-milestone-item {
+  background: #252136;
+  border-color: #3c354f;
+  color: #d4cde3;
+}
+
+html[data-theme="dark"] .career-topic-item:has(input:checked),
+html[data-theme="dark"] .career-milestone-item:has(input:checked) {
+  background: #34294d;
+  border-color: #8066c1;
+  color: #d8caff;
+}
+
+/* PROJECTS */
+
+html[data-theme="dark"] .career-level {
+  background: #193b36;
+  color: #7be0c1;
+}
+
+html[data-theme="dark"] .career-project-card p,
+html[data-theme="dark"] .career-resource-card p,
+html[data-theme="dark"] .career-project-card ul {
+  color: #b3acc3;
+}
+
+html[data-theme="dark"] .career-stack {
+  background: #34294d;
+  color: #c8b5ff;
+}
+
+html[data-theme="dark"] .career-feature-title {
+  color: #ded7ed;
+}
+
+/* STUDY ROUTINE */
+
+html[data-theme="dark"] .career-routine-card > strong {
+  color: #b9a4ff;
+}
+
+/* GOLDEN RULE */
+
+html[data-theme="dark"] .career-golden-rule {
+  background: #352c20;
+  border-color: #69532e;
+}
+
+html[data-theme="dark"] .career-golden-rule strong {
+  color: #f2d18b;
+}
+
+html[data-theme="dark"] .career-golden-rule p {
+  color: #d0b982;
+}
+
+/* ADDITIONAL SKILLS */
+
+html[data-theme="dark"] .career-additional-card p {
+  color: #b3acc3;
+}
+
+/* RESOURCES */
+
+html[data-theme="dark"] .career-resource-type {
+  background: #193a43;
+  color: #83dce5;
+}
+
+html[data-theme="dark"] .career-resource-card a {
+  color: #b9a4ff;
+}
+
+/* MILESTONE TRACKER */
+
+html[data-theme="dark"] .career-milestone-summary > div strong,
+html[data-theme="dark"] .career-milestone-summary > strong {
+  color: #b9a4ff;
+}
+
+html[data-theme="dark"] .career-milestone-summary > div span {
+  color: #aaa3bd;
+}
+
+html[data-theme="dark"] .career-milestone-index {
+  color: #b9a4ff;
+}
+
+/* ASSESSMENT AND QUIZ */
+
+html[data-theme="dark"] .career-assessment-card > p,
+html[data-theme="dark"] .career-result-card > p {
+  color: #b3acc3;
+}
+
+html[data-theme="dark"] .career-previous-result {
+  color: #b3acc3;
+}
+
+html[data-theme="dark"] .career-quiz-top {
+  color: #aaa3bd;
+}
+
+html[data-theme="dark"] .career-quiz-card h3 {
+  color: #eee9fa;
+}
+
+html[data-theme="dark"] .career-options label {
+  background: #252136;
+  border-color: #403951;
+  color: #d5cee4;
+}
+
+html[data-theme="dark"] .career-options label.selected {
+  background: #382b53;
+  border-color: #8d73d0;
+  color: #d9caff;
+}
+
+html[data-theme="dark"] .career-answered-count {
+  color: #aaa3bd;
+}
+
+/* RESUME */
+
+html[data-theme="dark"] .career-resume-content p {
+  color: #b3acc3;
+}
+
+html[data-theme="dark"] .career-resume-checklist {
+  background: #191727;
+  border: 1px solid #39334c;
+}
+
+html[data-theme="dark"] .career-resume-checklist strong {
+  color: #eee9fa;
+}
+
+html[data-theme="dark"] .career-resume-checklist span {
+  color: #b3acc3;
+}
+
+/* CERTIFICATE MODAL */
+
+html[data-theme="dark"] .career-certificate {
+  background: #252033;
+  color: #f0eafa;
+}
+
+html[data-theme="dark"] .career-certificate h2 {
+  color: #f0eafa;
+}
+
+html[data-theme="dark"] .career-certificate p {
+  color: #c2bacf;
+}
+
+html[data-theme="dark"] .career-modal-close {
+  color: #d8d0e6;
+}
+
+/* FINAL BANNER */
+
+html[data-theme="dark"] .career-final-banner {
+  background: linear-gradient(110deg, #302449, #193640);
+  border: 1px solid #494064;
+}
+
+html[data-theme="dark"] .career-final-banner > span {
+  color: #c0a9ff;
+}
+
+html[data-theme="dark"] .career-final-banner h2 {
+  color: #f1ebff;
+}
+
+html[data-theme="dark"] .career-final-banner p {
+  color: #c1b9d0;
+}
+
+/* SECONDARY BUTTON */
+
+html[data-theme="dark"] .career-secondary-btn {
+  background: #342b49;
+  border-color: #51436e;
+  color: #d2c2ff;
+}
+
+html[data-theme="dark"] .career-secondary-btn:hover {
+  background: #42345c;
+}
+
+/* HOVER EFFECTS */
+
+html[data-theme="dark"] .career-project-card:hover,
+html[data-theme="dark"] .career-resource-card:hover,
+html[data-theme="dark"] .career-additional-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+}
+
+/* DARK MODE RESPONSIVE - NO LAYOUT CHANGE */
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme="dark"] .career-page * {
+    transition: none !important;
+  }
+}

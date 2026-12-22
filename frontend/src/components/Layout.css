@@ -1,5 +1,6 @@
+
 /* =========================================
-   LAYOUT ALIGNMENT FIX
+   7 CODE ARENA - GLOBAL LAYOUT
 ========================================= */
 
 .app-layout {
@@ -10,6 +11,11 @@
   margin: 0;
   padding: 0;
   overflow-x: hidden;
+
+  background: var(--bg-primary);
+  color: var(--text-primary);
+
+  transition: background 0.25s ease, color 0.25s ease;
 }
 
 .training-ground-layout {
@@ -21,6 +27,9 @@
   margin: 0;
   padding: 0;
   gap: 0;
+
+  background: var(--bg-primary);
+  color: var(--text-primary);
 }
 
 .main-content {
@@ -31,6 +40,11 @@
   padding: 0;
   position: relative;
   box-sizing: border-box;
+
+  background: var(--bg-primary);
+  color: var(--text-primary);
+
+  transition: background 0.25s ease, color 0.25s ease;
 }
 
 /* MOBILE */
