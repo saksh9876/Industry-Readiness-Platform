@@ -1,7 +1,6 @@
 
 /* =========================================
-   7CODEARENA - PREMIUM WEBSITE HEADER
-   PROJECT MATCHING THEME
+   7 CODE ARENA - PREMIUM GLOBAL HEADER
 ========================================= */
 
 .website-header {
@@ -12,15 +11,11 @@
   z-index: 1000;
   box-sizing: border-box;
 
-  background: linear-gradient(
-    105deg,
-    #f5efff 0%,
-    #fbf9ff 50%,
-    #eaf8fc 100%
-  );
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
 
-  border: 1px solid #e8def5;
-  box-shadow: 0 2px 12px rgba(80, 55, 120, 0.07);
+  transition: background 0.25s ease, border-color 0.25s ease;
 }
 
 .website-header-inner {
@@ -79,7 +74,7 @@
   align-items: center;
   padding: 0 10px;
 
-  color: #554568;
+  color: var(--text-secondary);
   text-decoration: none;
   font-size: 15px;
   font-weight: 600;
@@ -89,14 +84,14 @@
 }
 
 .website-nav-link:hover {
-  color: #8054d8;
-  background: #f0eaff;
+  color: var(--primary);
+  background: var(--bg-hover);
 }
 
 /* ACTIVE MENU */
 
 .website-navigation .website-nav-link.active {
-  color: #8054d8;
+  color: var(--primary);
   font-weight: 700;
 }
 
@@ -108,12 +103,7 @@
   left: 10px;
   right: 10px;
 
-  background: linear-gradient(
-    90deg,
-    #8054d8,
-    #5bc9d8
-  );
-
+  background: linear-gradient(90deg, #8054d8, #5bc9d8);
   border-radius: 5px 5px 0 0;
   box-shadow: 0 0 8px rgba(128, 84, 216, 0.25);
 }
@@ -137,23 +127,23 @@
   align-items: center;
   justify-content: center;
 
-  border: 1px solid #e3d9f1;
+  border: 1px solid var(--border-color);
   border-radius: 50%;
 
-  background: #ffffff;
-  color: #8054d8;
+  background: var(--bg-card);
+  color: var(--primary);
 
   font-size: 22px;
   cursor: pointer;
 
-  box-shadow: 0 2px 7px rgba(80, 55, 120, 0.08);
+  box-shadow: var(--shadow);
   transition: all 0.25s ease;
 }
 
 .website-theme-button:hover {
   transform: translateY(-2px);
-  background: #f0eaff;
-  border-color: #c8b4ed;
+  background: var(--bg-hover);
+  border-color: var(--primary);
 }
 
 /* PREMIUM */
@@ -171,23 +161,19 @@
   border: none;
   border-radius: 30px;
 
-  background: linear-gradient(
-    110deg,
-    #9065e5,
-    #7048c4
-  );
+  background: linear-gradient(110deg, #9065e5, #7048c4);
 
   color: #ffffff;
   font-size: 14px;
   font-weight: 700;
 
   cursor: pointer;
-
   box-shadow: 0 3px 8px rgba(128, 84, 216, 0.22);
   transition: all 0.25s ease;
 }
 
 .website-premium-button span {
+  color: #ffffff;
   font-size: 19px;
 }
 
@@ -302,47 +288,4 @@
   .website-navigation {
     gap: 10px;
   }
-}
-
-/* =========================================
-   DARK MODE
-========================================= */
-
-.app-layout.dark-mode .website-header {
-  background: linear-gradient(
-    105deg,
-    #292033,
-    #202c3a
-  ) !important;
-
-  border-color: #393044;
-}
-
-.app-layout.dark-mode .website-nav-link {
-  color: #eee6ff;
-}
-
-.app-layout.dark-mode .website-nav-link:hover {
-  color: #c5aaff;
-  background: rgba(144, 101, 229, 0.15);
-}
-
-.app-layout.dark-mode .website-navigation .website-nav-link.active {
-  color: #d4bdff;
-}
-
-.app-layout.dark-mode .website-navigation .website-nav-link.active::after {
-  background: linear-gradient(90deg, #b18aff, #42c5d5);
-  box-shadow: 0 0 8px rgba(177, 138, 255, 0.4);
-}
-
-.app-layout.dark-mode .website-theme-button {
-  background: #302840;
-  color: #ffffff;
-  border-color: #51445f;
-}
-
-.app-layout.dark-mode .website-premium-button {
-  background: linear-gradient(110deg, #9065e5, #7048c4);
-  color: #ffffff;
 }

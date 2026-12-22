@@ -14,9 +14,11 @@ import Career from "./pages/Career";
 import Certificates from "./pages/Certificates";
 import SkillTree from "./pages/SkillTree";
 
+
 // Training Ground
 import TrainingHome from "./pages/TrainingHome";
 import TopicLearning from "./pages/TopicLearning";
+import Resources from "./pages/Resources";
 
 function App() {
   return (
@@ -42,6 +44,7 @@ function App() {
           {/* Training Ground Home */}
           <Route path="/training-ground" element={<TrainingHome />} />
           <Route path="/topic/:topicId" element={<TopicLearning />} />
+          <Route path="/resources" element={<Resources />} />
 
         </Route>
       </Routes>

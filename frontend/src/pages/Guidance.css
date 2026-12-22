@@ -1686,3 +1686,183 @@
     font-size: 8px;
   }
 }
+/* =========================================
+   GUIDANCE PAGE - DARK MODE
+   Theme source: Layout.jsx
+========================================= */
+
+html[data-theme="dark"] .gp-page {
+  --gp-bg: #111827;
+  --gp-card: #1e293b;
+  --gp-panel: #243247;
+  --gp-text: #f1f5f9;
+  --gp-muted: #aab7c8;
+  --gp-border: #35445a;
+
+  background: var(--gp-bg);
+  color: var(--gp-text);
+}
+
+/* Main headings and text */
+html[data-theme="dark"] .gp-page h1,
+html[data-theme="dark"] .gp-page h2,
+html[data-theme="dark"] .gp-page h3,
+html[data-theme="dark"] .gp-page h4,
+html[data-theme="dark"] .gp-page p,
+html[data-theme="dark"] .gp-page label {
+  color: var(--gp-text);
+}
+
+/* Header and welcome section */
+html[data-theme="dark"] .gp-page .gp-page-header,
+html[data-theme="dark"] .gp-page .gp-welcome {
+  background: #1e293b;
+  color: var(--gp-text);
+  border-color: var(--gp-border);
+}
+
+/* Statistics cards */
+html[data-theme="dark"] .gp-page .gp-stat-card {
+  background: var(--gp-card);
+  color: var(--gp-text);
+  border-color: var(--gp-border);
+}
+
+/* Sections and panels */
+html[data-theme="dark"] .gp-page .gp-section,
+html[data-theme="dark"] .gp-page .gp-panel {
+  background: var(--gp-card);
+  color: var(--gp-text);
+  border-color: var(--gp-border);
+}
+
+/* Secondary text */
+html[data-theme="dark"] .gp-page .gp-muted,
+html[data-theme="dark"] .gp-page .gp-page-subtitle {
+  color: var(--gp-muted);
+}
+
+/* Tables */
+html[data-theme="dark"] .gp-page table {
+  color: var(--gp-text);
+}
+
+html[data-theme="dark"] .gp-page th {
+  background: #29384d;
+  color: #e2e8f0;
+  border-color: var(--gp-border);
+}
+
+html[data-theme="dark"] .gp-page td {
+  background: var(--gp-card);
+  color: #dbe4f0;
+  border-color: var(--gp-border);
+}
+
+/* Inputs and search */
+html[data-theme="dark"] .gp-page input,
+html[data-theme="dark"] .gp-page select,
+html[data-theme="dark"] .gp-page textarea {
+  background: #172235;
+  color: #f1f5f9;
+  border-color: var(--gp-border);
+}
+
+html[data-theme="dark"] .gp-page input::placeholder,
+html[data-theme="dark"] .gp-page textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* Tabs and buttons */
+html[data-theme="dark"] .gp-page button {
+  color: inherit;
+}
+
+/* Modal */
+html[data-theme="dark"] .gp-page .gp-modal {
+  background: #1e293b;
+  color: var(--gp-text);
+  border-color: var(--gp-border);
+}
+
+/* Roadmap and insight cards */
+html[data-theme="dark"] .gp-page .gp-insight,
+html[data-theme="dark"] .gp-page .gp-roadmap,
+html[data-theme="dark"] .gp-page .gp-mentor,
+html[data-theme="dark"] .gp-page .gp-assessment {
+  background: var(--gp-card);
+  color: var(--gp-text);
+  border-color: var(--gp-border);
+}
+/* SMART LEARNING INSIGHTS - DARK MODE */
+
+html[data-theme="dark"] .gp-page .gp-insights,
+html[data-theme="dark"] .gp-page .gp-insights-card,
+html[data-theme="dark"] .gp-page .gp-insight-card {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #35445a !important;
+}
+
+html[data-theme="dark"] .gp-page .gp-insights *,
+html[data-theme="dark"] .gp-page .gp-insights-card *,
+html[data-theme="dark"] .gp-page .gp-insight-card * {
+  color: #e2e8f0;
+}
+
+html[data-theme="dark"] .gp-page .gp-insights p,
+html[data-theme="dark"] .gp-page .gp-insight-card p {
+  color: #aebbd0;
+}
+/* SMART LEARNING INSIGHTS - TEXT VISIBILITY FIX */
+
+html[data-theme="dark"] .gp-page .gp-insights *,
+html[data-theme="dark"] .gp-page .gp-insights-card *,
+html[data-theme="dark"] .gp-page .gp-insight-card * {
+  color: #f1f5f9 !important;
+}
+
+html[data-theme="dark"] .gp-page .gp-insights p,
+html[data-theme="dark"] .gp-page .gp-insights-card p,
+html[data-theme="dark"] .gp-page .gp-insight-card p {
+  color: #cbd5e1 !important;
+}
+
+html[data-theme="dark"] .gp-page .gp-insights h3,
+html[data-theme="dark"] .gp-page .gp-insight-card h3 {
+  color: #ffffff !important;
+}
+/* =========================================
+   KEEP THE MOMENTUM - DARK MODE
+========================================= */
+
+html[data-theme="dark"] .gp-page .gp-achievement-banner {
+  background: linear-gradient(
+    135deg,
+    #252044 0%,
+    #302653 55%,
+    #19364a 100%
+  ) !important;
+
+  border-color: #514477 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .gp-page .gp-achievement-banner h2,
+html[data-theme="dark"] .gp-page .gp-achievement-banner h3 {
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .gp-page .gp-achievement-banner p {
+  color: #d5cde8 !important;
+}
+
+html[data-theme="dark"] .gp-page .gp-achievement-banner a {
+  background: #8b5cf6 !important;
+  color: #ffffff !important;
+  border-color: #a78bfa !important;
+}
+
+html[data-theme="dark"] .gp-page .gp-achievement-banner a:hover {
+  background: #7c3aed !important;
+}

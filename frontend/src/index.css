@@ -1,5 +1,54 @@
 
-/* Global Reset */
+/* =========================================
+   7 CODE ARENA - GLOBAL THEME SYSTEM
+========================================= */
+
+:root {
+  color-scheme: light;
+
+  --bg-primary: #f8f7fc;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-hover: #f1edfa;
+
+  --text-primary: #302447;
+  --text-secondary: #817990;
+  --text-muted: #a39bad;
+
+  --border-color: #e9e3f2;
+
+  --primary: #8057c9;
+  --primary-hover: #6d45b5;
+
+  --input-bg: #ffffff;
+  --shadow: 0 4px 18px rgba(48, 36, 71, 0.06);
+}
+
+/* DARK THEME */
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-primary: #0f172a;
+  --bg-secondary: #172033;
+  --bg-card: #1e293b;
+  --bg-hover: #29364b;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --border-color: #334155;
+
+  --primary: #a78bfa;
+  --primary-hover: #8b5cf6;
+
+  --input-bg: #172033;
+  --shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* GLOBAL RESET */
+
 * {
   margin: 0;
   padding: 0;
@@ -18,24 +67,62 @@ body,
 body {
   overflow-x: hidden;
   font-family: Arial, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background 0.25s ease, color 0.25s ease;
 }
 
-/* Recent Activities */
+/* COMMON ELEMENTS */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+}
+
+p, label, span {
+  color: inherit;
+}
+
+input,
+select,
+textarea {
+  background: var(--input-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-muted);
+}
+
+/* COMMON CARDS */
+
+.card,
+.dashboard-card,
+.stat-card {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow);
+}
+
+/* RECENT ACTIVITIES */
+
 .recent-activities {
   margin-top: 30px;
   padding: 25px;
-  background: #1e293b;
-  border: 1px solid #334155;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
   border-radius: 12px;
 }
 
 .recent-activities h2 {
   font-size: 20px;
-  color: #f1f5f9;
+  color: var(--text-primary);
 }
 
 .activity-subtitle {
-  color: #94a3b8;
+  color: var(--text-secondary);
   font-size: 13px;
   margin-top: 8px;
   margin-bottom: 20px;
@@ -46,30 +133,30 @@ body {
   align-items: center;
   gap: 15px;
   padding: 18px 0;
-  border-top: 1px solid #334155;
+  border-top: 1px solid var(--border-color);
 }
 
 .activity-icon {
   font-size: 22px;
-  background: #273b59;
+  background: var(--bg-hover);
   padding: 12px;
   border-radius: 10px;
 }
 
 .activity-item h4 {
-  color: #e2e8f0;
+  color: var(--text-primary);
   font-size: 14px;
 }
 
 .activity-item p {
-  color: #94a3b8;
+  color: var(--text-secondary);
   font-size: 12px;
   margin-top: 5px;
 }
 
 .activity-time {
   margin-left: auto;
-  color: #60a5fa;
+  color: var(--primary);
   font-size: 12px;
   white-space: nowrap;
 }
